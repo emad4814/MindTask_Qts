@@ -1,0 +1,2023 @@
+[
+  {
+    "id": 1,
+    "text_ar": "العقل هو كل شيء؛ ما تفكر فيه تصبحه.",
+    "text_en": "The mind is everything. What you think you become.",
+    "author": "بوذا",
+    "category": "philosophy"
+  },
+  {
+    "id": 2,
+    "text_ar": "الوقت كالسيف إن لم تقطعه قطعك.",
+    "text_en": "Time is like a sword. If you don't cut it, it will cut you.",
+    "author": "مثل عربي",
+    "category": "life"
+  },
+  {
+    "id": 3,
+    "text_ar": "من عرف نفسه فقد عرف ربه.",
+    "text_en": "Whoever knows himself has indeed known his Lord.",
+    "author": "حكمة صوفية",
+    "category": "wisdom"
+  },
+  {
+    "id": 4,
+    "text_ar": "الصبر مفتاح الفرج.",
+    "text_en": "Patience is the key to relief.",
+    "author": "مثل عربي",
+    "category": "life"
+  },
+  {
+    "id": 5,
+    "text_ar": "أعمق الصمت أحيانًا أعظم من ألف كلمة.",
+    "text_en": "Sometimes the deepest silence is greater than a thousand words.",
+    "author": "حكمة",
+    "category": "wisdom"
+  },
+  {
+    "id": 6,
+    "text_ar": "النجاح ليس أن تصل إلى القمة، بل أن تبقى إنسانًا هناك.",
+    "text_en": "Success is not reaching the top, but remaining human at the top.",
+    "author": "فلسفة نجاح",
+    "category": "success"
+  },
+  {
+    "id": 7,
+    "text_ar": "الإنسان لا يتغير إلا إذا شعر بالحاجة للتغيير.",
+    "text_en": "A person does not change unless they feel the need to change.",
+    "author": "فلسفة",
+    "category": "self-development"
+  },
+  {
+    "id": 8,
+    "text_ar": "العقل الذي لا يتسائل، يظل صغيرًا.",
+    "text_en": "The mind that does not question remains small.",
+    "author": "فكر",
+    "category": "philosophy"
+  },
+  {
+    "id": 9,
+    "text_ar": "الحرية هي أن تعرف حدودك وتحترمها.",
+    "text_en": "Freedom is knowing your limits and respecting them.",
+    "author": "فلسفة",
+    "category": "life"
+  },
+  {
+    "id": 10,
+    "text_ar": "كل يوم جديد فرصة لفهم الحياة بطريقة أفضل.",
+    "text_en": "Every new day is an opportunity to understand life better.",
+    "author": "تأمل",
+    "category": "life"
+  },
+  {
+    "id": 11,
+    "text_ar": "من لا يستطيع التحكم في غضبه، يسيطر عليه.",
+    "text_en": "He who cannot control his anger is controlled by it.",
+    "author": "مثل عربي",
+    "category": "wisdom"
+  },
+  {
+    "id": 12,
+    "text_ar": "أعظم شجاعة هي مواجهة نفسك بصدق.",
+    "text_en": "The greatest courage is facing yourself honestly.",
+    "author": "حكمة",
+    "category": "self-development"
+  },
+  {
+    "id": 13,
+    "text_ar": "العطاء هو سر السعادة الحقيقية.",
+    "text_en": "Giving is the secret to true happiness.",
+    "author": "فلسفة",
+    "category": "life"
+  },
+  {
+    "id": 14,
+    "text_ar": "النجاح لا يُقاس بالمكانة، بل بالسلام الداخلي.",
+    "text_en": "Success is not measured by status, but by inner peace.",
+    "author": "فلسفة نجاح",
+    "category": "success"
+  },
+  {
+    "id": 15,
+    "text_ar": "الحكمة تبدأ بالاستماع قبل التحدث.",
+    "text_en": "Wisdom begins with listening before speaking.",
+    "author": "حكمة",
+    "category": "wisdom"
+  },
+  {
+    "id": 16,
+    "text_ar": "الحياة قصيرة، فلا تهدرها في الكراهية.",
+    "text_en": "Life is short, do not waste it on hatred.",
+    "author": "مثل عربي",
+    "category": "life"
+  },
+  {
+    "id": 17,
+    "text_ar": "القوة الحقيقية تكمن في القدرة على الهدوء عند العاصفة.",
+    "text_en": "True strength lies in the ability to stay calm in a storm.",
+    "author": "حكمة",
+    "category": "self-development"
+  },
+  {
+    "id": 18,
+    "text_ar": "من لا يخطئ لا يتعلم.",
+    "text_en": "He who does not make mistakes, does not learn.",
+    "author": "مثل عربي",
+    "category": "life"
+  },
+  {
+    "id": 19,
+    "text_ar": "كل يوم فرصة جديدة لتكون نسخة أفضل من نفسك.",
+    "text_en": "Every day is a new opportunity to be a better version of yourself.",
+    "author": "تطوير الذات",
+    "category": "self-development"
+  },
+  {
+    "id": 20,
+    "text_ar": "العقل الواعي يرى الفرص في كل مشكلة.",
+    "text_en": "The conscious mind sees opportunities in every problem.",
+    "author": "فلسفة",
+    "category": "mind"
+  },
+  {
+    "id": 21,
+    "text_ar": "السعادة لا تأتي من الخارج، بل من الداخل.",
+    "text_en": "Happiness does not come from outside, but from within.",
+    "author": "حكمة",
+    "category": "life"
+  },
+  {
+    "id": 22,
+    "text_ar": "العاطفة بدون عقل مثل السفينة بدون دفة.",
+    "text_en": "Emotion without reason is like a ship without a rudder.",
+    "author": "فلسفة",
+    "category": "mind"
+  },
+  {
+    "id": 23,
+    "text_ar": "النجاح هو القدرة على مواجهة الفشل بدون أن تفقد الأمل.",
+    "text_en": "Success is the ability to face failure without losing hope.",
+    "author": "فلسفة نجاح",
+    "category": "success"
+  },
+  {
+    "id": 24,
+    "text_ar": "التغيير يبدأ من الداخل، قبل أن يظهر في الخارج.",
+    "text_en": "Change begins from within before it shows outside.",
+    "author": "تأمل",
+    "category": "self-development"
+  },
+  {
+    "id": 25,
+    "text_ar": "المعرفة لا تساوي شيئًا بدون التطبيق.",
+    "text_en": "Knowledge is nothing without application.",
+    "author": "فلسفة",
+    "category": "knowledge"
+  },
+  {
+    "id": 26,
+    "text_ar": "الأمل هو الضوء الذي لا ينطفئ مهما طال الظلام.",
+    "text_en": "Hope is the light that never goes out no matter how long the darkness lasts.",
+    "author": "حكمة",
+    "category": "life"
+  },
+  {
+    "id": 27,
+    "text_ar": "الصديق الحقيقي يظهر في وقت الشدة.",
+    "text_en": "A true friend shows up in times of hardship.",
+    "author": "مثل عربي",
+    "category": "relationships"
+  },
+  {
+    "id": 28,
+    "text_ar": "الحياة بدون تحدي لا طعم لها.",
+    "text_en": "Life without challenge has no flavor.",
+    "author": "فلسفة",
+    "category": "life"
+  },
+  {
+    "id": 29,
+    "text_ar": "القناعة كنز لا يفنى.",
+    "text_en": "Contentment is an inexhaustible treasure.",
+    "author": "مثل عربي",
+    "category": "wisdom"
+  },
+  {
+    "id": 30,
+    "text_ar": "النجاح رحلة، وليس محطة.",
+    "text_en": "Success is a journey, not a destination.",
+    "author": "فلسفة نجاح",
+    "category": "success"
+  },
+  {
+    "id": 31,
+    "text_ar": "الوعي الذاتي هو بداية الحكمة.",
+    "text_en": "Self-awareness is the beginning of wisdom.",
+    "author": "حكمة",
+    "category": "mind"
+  },
+  {
+    "id": 32,
+    "text_ar": "من لا يسعى للتعلم، يبقى مكانه.",
+    "text_en": "He who does not strive to learn, remains in place.",
+    "author": "فلسفة",
+    "category": "knowledge"
+  },
+  {
+    "id": 33,
+    "text_ar": "النجاح الحقيقي هو أن تتحلى بالقيم وأنت في القمة.",
+    "text_en": "True success is maintaining your values at the top.",
+    "author": "فلسفة نجاح",
+    "category": "success"
+  },
+  {
+    "id": 34,
+    "text_ar": "الحكمة أن تعرف متى تتحدث ومتى تصمت.",
+    "text_en": "Wisdom is knowing when to speak and when to stay silent.",
+    "author": "حكمة",
+    "category": "wisdom"
+  },
+  {
+    "id": 35,
+    "text_ar": "الحياة قصيرة جدًا لتضييعها في الحقد.",
+    "text_en": "Life is too short to waste it on hatred.",
+    "author": "مثل عربي",
+    "category": "life"
+  },
+  {
+    "id": 36,
+    "text_ar": "العقل المرن يتكيف مع التغيرات بسهولة.",
+    "text_en": "A flexible mind adapts to changes easily.",
+    "author": "فلسفة",
+    "category": "mind"
+  },
+  {
+    "id": 37,
+    "text_ar": "الشجاعة هي أن تفعل ما تخاف أن تفعله.",
+    "text_en": "Courage is doing what you fear to do.",
+    "author": "حكمة",
+    "category": "self-development"
+  },
+  {
+    "id": 38,
+    "text_ar": "النجاح يتطلب المثابرة أكثر من الموهبة.",
+    "text_en": "Success requires perseverance more than talent.",
+    "author": "فلسفة نجاح",
+    "category": "success"
+  },
+  {
+    "id": 39,
+    "text_ar": "الهدوء الداخلي قوة لا يستهان بها.",
+    "text_en": "Inner calm is a power not to be underestimated.",
+    "author": "حكمة",
+    "category": "mind"
+  },
+  {
+    "id": 40,
+    "text_ar": "العطاء بدون انتظار مقابل أجمل هدية لنفسك.",
+    "text_en": "Giving without expecting anything in return is the best gift to yourself.",
+    "author": "فلسفة",
+    "category": "life"
+  },
+  {
+    "id": 41,
+    "text_ar": "التجربة أعظم معلم.",
+    "text_en": "Experience is the greatest teacher.",
+    "author": "مثل عربي",
+    "category": "knowledge"
+  },
+  {
+    "id": 42,
+    "text_ar": "كل بداية جديدة تحمل فرصة للنمو.",
+    "text_en": "Every new beginning carries an opportunity to grow.",
+    "author": "تأمل",
+    "category": "life"
+  },
+  {
+    "id": 43,
+    "text_ar": "العقل السليم في الجسم السليم.",
+    "text_en": "A sound mind in a sound body.",
+    "author": "مثل عربي",
+    "category": "mind"
+  },
+  {
+    "id": 44,
+    "text_ar": "النجاح لا يقاس بما تملك، بل بما تتعلمه.",
+    "text_en": "Success is not measured by what you have, but by what you learn.",
+    "author": "فلسفة نجاح",
+    "category": "success"
+  },
+  {
+    "id": 45,
+    "text_ar": "المعرفة بلا تطبيق كالزراعة بلا ماء.",
+    "text_en": "Knowledge without application is like farming without water.",
+    "author": "حكمة",
+    "category": "knowledge"
+  },
+  {
+    "id": 46,
+    "text_ar": "السعادة الحقيقية تكمن في القناعة بما لديك.",
+    "text_en": "True happiness lies in being content with what you have.",
+    "author": "مثل عربي",
+    "category": "life"
+  },
+  {
+    "id": 47,
+    "text_ar": "العقل المرن يرى الحلول حيث يرى الآخرون المشاكل.",
+    "text_en": "A flexible mind sees solutions where others see problems.",
+    "author": "فلسفة",
+    "category": "mind"
+  },
+  {
+    "id": 48,
+    "text_ar": "الصديق الوفي يظهر في الأوقات الصعبة.",
+    "text_en": "A loyal friend shows up in difficult times.",
+    "author": "مثل عربي",
+    "category": "relationships"
+  },
+  {
+    "id": 49,
+    "text_ar": "النجاح رحلة مستمرة لا تتوقف.",
+    "text_en": "Success is a continuous journey that never stops.",
+    "author": "فلسفة نجاح",
+    "category": "success"
+  },
+  {
+    "id": 50,
+    "text_ar": "العقل الواعي يكتشف الفرص في كل تحدٍ.",
+    "text_en": "The conscious mind discovers opportunities in every challenge.",
+    "author": "فلسفة",
+    "category": "mind"
+  },
+ {
+    "id": 51,
+    "text_ar": "ليست الحياة بما يحدث لنا، بل بما نفعل بما يحدث لنا. كل تجربة، سواء أكانت فرحًا أو ألمًا، تحمل في طياتها درسًا لا يقدّر بثمن.",
+    "text_en": "Life is not what happens to us, but what we do with what happens to us. Every experience, whether joy or pain, carries a lesson invaluable in its depth.",
+    "author": "Carl Jung",
+    "category": "life"
+  },
+  {
+    "id": 52,
+    "text_ar": "العقل البشري مثل البحر، كلما غصت فيه، اكتشفت أعماقًا لم تخطر على بالك، وحكمةً لا يقدرها السطح.",
+    "text_en": "The human mind is like the ocean; the deeper you dive, the more unseen depths and wisdom you discover beyond the surface.",
+    "author": "حكمة فلسفية",
+    "category": "mind"
+  },
+  {
+    "id": 53,
+    "text_ar": "أعظم معركة يخوضها الإنسان هي معركة فهم ذاته، ومعرفة دوافعه ومخاوفه، لأن من عرف نفسه، عرف الحياة بعُمقها الحقيقي.",
+    "text_en": "The greatest battle a person fights is understanding themselves, knowing their motives and fears, for he who knows himself knows life in its true depth.",
+    "author": "Socrates",
+    "category": "self"
+  },
+  {
+    "id": 54,
+    "text_ar": "النجاح ليس في جمع المال أو الشهرة، بل في قدرتك على مواجهة فشلك، والتعلم من أخطائك، والاستمرار رغم كل العوائق.",
+    "text_en": "Success is not in amassing wealth or fame, but in your ability to face failure, learn from your mistakes, and persist despite all obstacles.",
+    "author": "Napoleon Hill",
+    "category": "success"
+  },
+  {
+    "id": 55,
+    "text_ar": "الزمن لا ينتظر أحدًا، وكل لحظة تمر هي فرصة لن تعود. اختر أن تصنع من كل يوم حكاية تستحق أن تُروى.",
+    "text_en": "Time waits for no one, and every passing moment is an opportunity that will not return. Choose to make each day a story worth telling.",
+    "author": "Paulo Coelho",
+    "category": "time"
+  },
+  {
+    "id": 56,
+    "text_ar": "الصمت أحيانًا أقوى من الكلمات، فهو يسمح للروح بالتنفس، ويمنح العقل فرصة لفهم ما وراء الظاهر.",
+    "text_en": "Sometimes silence is stronger than words; it allows the soul to breathe and gives the mind a chance to understand what lies beyond the surface.",
+    "author": "حكمة",
+    "category": "mind"
+  },
+  {
+    "id": 57,
+    "text_ar": "العاطفة بدون حكمة قد تجرّك إلى الهاوية، والحكمة بدون قلب تفقد معناها. التوازن بين العقل والقلب هو سر السعادة الحقيقية.",
+    "text_en": "Emotion without wisdom can drag you into the abyss, and wisdom without heart loses its meaning. The balance between mind and heart is the secret to true happiness.",
+    "author": "حكمة",
+    "category": "wisdom"
+  },
+  {
+    "id": 58,
+    "text_ar": "الحرية الحقيقية ليست في القدرة على فعل ما تريد فقط، بل في القدرة على اختيار ما هو صائب حتى عندما يكون صعبًا.",
+    "text_en": "True freedom is not merely the ability to do what you want, but the ability to choose what is right even when it is difficult.",
+    "author": "Epictetus",
+    "category": "philosophy"
+  },
+  {
+    "id": 59,
+    "text_ar": "كل جرح يتركه الزمن في قلبك، يحمل درسًا ثمينًا عن الحب، الصبر، والقوة الداخلية التي لم تعرفها من قبل.",
+    "text_en": "Every wound time leaves on your heart carries a valuable lesson about love, patience, and inner strength you never knew existed.",
+    "author": "حكمة",
+    "category": "life"
+  },
+  {
+    "id": 60,
+    "text_ar": "التغيير ليس حدثًا خارجيًا فقط، بل هو رحلة داخلية. كلما فهمت نفسك بعمق، كلما أصبح العالم من حولك أكثر وضوحًا.",
+    "text_en": "Change is not just an external event; it is an inner journey. The deeper you understand yourself, the clearer the world around you becomes.",
+    "author": "Carl Jung",
+    "category": "self-development"
+  },
+  {
+    "id": 61,
+    "text_ar": "أحيانًا تحتاج للابتعاد عن كل شيء وصمت كل الأصوات لتسمع صوت قلبك وحكمتك الداخلية.",
+    "text_en": "Sometimes you need to step away from everything and silence all voices to hear your heart and inner wisdom.",
+    "author": "حكمة",
+    "category": "mind"
+  },
+  {
+    "id": 62,
+    "text_ar": "القوة الحقيقية ليست في السيطرة على الآخرين، بل في السيطرة على نفسك ومشاعرك وردود أفعالك.",
+    "text_en": "True strength is not controlling others, but controlling yourself, your emotions, and your reactions.",
+    "author": "حكمة",
+    "category": "self-development"
+  },
+  {
+    "id": 63,
+    "text_ar": "الحياة قصيرة جدًا لتعيشها وفق توقعات الآخرين، عش حياتك وفق قيمك وأحلامك.",
+    "text_en": "Life is too short to live by the expectations of others; live according to your values and dreams.",
+    "author": "Steve Jobs",
+    "category": "life"
+  },
+  {
+    "id": 64,
+    "text_ar": "أعظم اكتشافات الإنسان تأتي من التساؤل المستمر، ومن الجرأة على مواجهة المجهول.",
+    "text_en": "The greatest human discoveries come from constant questioning and the courage to face the unknown.",
+    "author": "Albert Einstein",
+    "category": "knowledge"
+  },
+  {
+    "id": 65,
+    "text_ar": "النجاح لا يُقاس بما حققته، بل بمدى قدرتك على رفع الآخرين معك في طريقك.",
+    "text_en": "Success is not measured by what you achieve, but by how much you lift others along your way.",
+    "author": "حكمة",
+    "category": "success"
+  },
+  {
+    "id": 66,
+    "text_ar": "العاطفة الحقيقية هي أن تحب بدون انتظار مقابل، وأن تمنح الأمان والدعم بصمت.",
+    "text_en": "True emotion is to love without expecting anything in return, and to give safety and support in silence.",
+    "author": "حكمة",
+    "category": "love"
+  },
+  {
+    "id": 67,
+    "text_ar": "الوقت هو أثمن ما نملك، وإضاعته يعني ضياع الفرص التي لا تعود.",
+    "text_en": "Time is the most precious thing we have, and wasting it means losing opportunities that never return.",
+    "author": "Benjamin Franklin",
+    "category": "time"
+  },
+  {
+    "id": 68,
+    "text_ar": "العقل الواعي يرى الحلول حيث يرى الآخرون العقبات، ويفهم أن كل مشكلة تحمل بذور فرص جديدة.",
+    "text_en": "The conscious mind sees solutions where others see obstacles and understands that every problem carries seeds of new opportunities.",
+    "author": "حكمة",
+    "category": "mind"
+  },
+  {
+    "id": 69,
+    "text_ar": "أعظم تحدٍ في الحياة هو أن تحافظ على نفسك صادقًا مع قيمك ومبادئك مهما كانت الضغوط.",
+    "text_en": "The greatest challenge in life is to remain true to your values and principles regardless of pressure.",
+    "author": "حكمة",
+    "category": "self-development"
+  },
+  {
+    "id": 70,
+    "text_ar": "أحيانًا يجب أن تضيع في صمتك لتكتشف حقيقة ما يهمك حقًا وما يستحق وقتك.",
+    "text_en": "Sometimes you must get lost in your silence to discover what truly matters to you and what deserves your time.",
+    "author": "حكمة",
+    "category": "life"
+  },
+{
+    "id": 71,
+    "text_ar": "الأحلام الكبيرة تبدأ بخطوة صغيرة، وكل خطوة تتطلب شجاعة لمواجهة خوفك من الفشل.",
+    "text_en": "Great dreams begin with a small step, and each step requires courage to face your fear of failure.",
+    "author": "Napoleon Hill",
+    "category": "motivation"
+  },
+  {
+    "id": 72,
+    "text_ar": "ليس المهم أن تصل بسرعة، بل أن تصل مع نفسك سليمة وقيمك محفوظة.",
+    "text_en": "It is not important to arrive quickly, but to arrive with yourself intact and your values preserved.",
+    "author": "حكمة",
+    "category": "success"
+  },
+  {
+    "id": 73,
+    "text_ar": "الهدوء النفسي لا يعني غياب المشاكل، بل القدرة على مواجهة كل مشكلة بثبات ووضوح.",
+    "text_en": "Inner calm does not mean absence of problems, but the ability to face every problem with steadiness and clarity.",
+    "author": "حكمة",
+    "category": "mind"
+  },
+  {
+    "id": 74,
+    "text_ar": "الحياة قصيرة لتضيعها في الخوف، كل لحظة فرصة لتكون الشخص الذي لطالما حلمت أن تكونه.",
+    "text_en": "Life is too short to waste it in fear; every moment is an opportunity to become the person you have always dreamed to be.",
+    "author": "Paulo Coelho",
+    "category": "life"
+  },
+  {
+    "id": 75,
+    "text_ar": "الشجاعة ليست غياب الخوف، بل الاستمرار رغم الخوف، والمضي قدمًا نحو ما يؤمن به قلبك.",
+    "text_en": "Courage is not the absence of fear, but continuing despite fear, moving forward towards what your heart believes in.",
+    "author": "Nelson Mandela",
+    "category": "courage"
+  },
+  {
+    "id": 76,
+    "text_ar": "العقل الذي لا يتسائل يبقى أسيرًا للمألوف، والعقل الذي يسأل يفتح أبوابًا جديدة للحياة.",
+    "text_en": "A mind that does not question remains a prisoner of the familiar; a mind that questions opens new doors to life.",
+    "author": "Albert Einstein",
+    "category": "mind"
+  },
+  {
+    "id": 77,
+    "text_ar": "الصمت أحيانًا أكثر تأثيرًا من الكلام، لأنه يعطي المساحة للعقل والفهم العميق لما يحدث.",
+    "text_en": "Sometimes silence is more powerful than words, because it gives space for the mind and deep understanding of what is happening.",
+    "author": "حكمة",
+    "category": "wisdom"
+  },
+  {
+    "id": 78,
+    "text_ar": "القوة الحقيقية تظهر في القدرة على التسامح، حتى مع من سببوا لك الألم.",
+    "text_en": "True strength shows in the ability to forgive, even those who caused you pain.",
+    "author": "حكمة",
+    "category": "self-development"
+  },
+  {
+    "id": 79,
+    "text_ar": "النجاح ليس فقط بما تملك، بل بما تفعله للآخرين، وكيف تترك أثرًا إيجابيًا في حياتهم.",
+    "text_en": "Success is not only in what you have, but in what you do for others and how you leave a positive impact in their lives.",
+    "author": "حكمة",
+    "category": "success"
+  },
+  {
+    "id": 80,
+    "text_ar": "الوعي الداخلي هو الضوء الذي ينير طريقك عندما يغلفك الظلام من الخارج.",
+    "text_en": "Inner awareness is the light that illuminates your path when darkness surrounds you from outside.",
+    "author": "حكمة",
+    "category": "mind"
+  },
+  {
+    "id": 81,
+    "text_ar": "الحب الحقيقي هو أن تمنح بدون توقع مقابل، وأن تستمع دون الحكم، وأن تدعم دون شروط.",
+    "text_en": "True love is giving without expecting anything in return, listening without judgment, and supporting without conditions.",
+    "author": "حكمة",
+    "category": "love"
+  },
+  {
+    "id": 82,
+    "text_ar": "كل تجربة صعبة تحمل في طياتها فرصة للنمو، وكل ألم يمر به الإنسان يترك بصمة قوة داخله.",
+    "text_en": "Every difficult experience carries within it an opportunity to grow, and every pain a person endures leaves a mark of strength inside.",
+    "author": "حكمة",
+    "category": "life"
+  },
+  {
+    "id": 83,
+    "text_ar": "التغيير لا يبدأ من الخارج، بل يبدأ من داخلك، من التفكير في طريقة جديدة لرؤية العالم والتصرف فيه.",
+    "text_en": "Change does not start from outside; it begins within, from thinking in a new way about how to see and act in the world.",
+    "author": "Carl Jung",
+    "category": "self-development"
+  },
+  {
+    "id": 84,
+    "text_ar": "العقل الواعي يرى فرصًا حيث يرى الآخرون مشاكل، ويحوّل كل عائق إلى درس ثمين.",
+    "text_en": "The conscious mind sees opportunities where others see problems, turning every obstacle into a valuable lesson.",
+    "author": "حكمة",
+    "category": "mind"
+  },
+  {
+    "id": 85,
+    "text_ar": "النجاح الحقيقي هو أن تستمر في السعي حتى عندما يفقد العالم الإيمان بك.",
+    "text_en": "True success is to keep striving even when the world loses faith in you.",
+    "author": "حكمة",
+    "category": "success"
+  },
+  {
+    "id": 86,
+    "text_ar": "الصبر ليس انتظار الوقت، بل هو القدرة على الحفاظ على هدوء النفس بينما تعمل لتحقيق هدفك.",
+    "text_en": "Patience is not waiting for time, but the ability to keep your calm while working towards your goal.",
+    "author": "حكمة",
+    "category": "self-development"
+  },
+  {
+    "id": 87,
+    "text_ar": "كل إنسان يحمل بداخله قوة لم يعرفها بعد، وكل تحدٍ يكشف عن جزء جديد من هذه القوة.",
+    "text_en": "Every person carries within them a strength yet unknown, and every challenge reveals a new part of that strength.",
+    "author": "حكمة",
+    "category": "self-development"
+  },
+  {
+    "id": 88,
+    "text_ar": "الحياة ليست عن البحث عن نفسك، بل عن خلق نفسك بكل وعي وإرادة.",
+    "text_en": "Life is not about finding yourself, but about creating yourself with full awareness and will.",
+    "author": "George Bernard Shaw",
+    "category": "self-development"
+  },
+  {
+    "id": 89,
+    "text_ar": "النجاح هو أن تستيقظ كل صباح بعزم أكبر من الأمس، مهما كانت العقبات التي واجهتها.",
+    "text_en": "Success is waking up each morning with greater determination than yesterday, no matter the obstacles you faced.",
+    "author": "حكمة",
+    "category": "success"
+  },
+  {
+    "id": 90,
+    "text_ar": "الهدوء الداخلي هو مهارة يجب صقلها، لأنه يسمح لك برؤية الحقيقة بوضوح في عالم مليء بالفوضى.",
+    "text_en": "Inner calm is a skill to be honed, as it allows you to see truth clearly in a world full of chaos.",
+    "author": "حكمة",
+    "category": "mind"
+  },
+  {
+    "id": 91,
+    "text_ar": "الحياة رحلة مليئة بالفرص، ومن يملك الشجاعة ليغتنمها، يكتب قصته بيده.",
+    "text_en": "Life is a journey full of opportunities, and those who have the courage to seize them write their story with their own hands.",
+    "author": "حكمة",
+    "category": "life"
+  },
+  {
+    "id": 92,
+    "text_ar": "العقل الذي لا يواجه التحديات يظل صغيرًا، والعقل الذي يتحدى نفسه ينمو بلا حدود.",
+    "text_en": "A mind that does not face challenges remains small, and a mind that challenges itself grows without limits.",
+    "author": "حكمة",
+    "category": "mind"
+  },
+  {
+    "id": 93,
+    "text_ar": "النجاح هو أن تتعلم كيف تسقط بدون أن تفقد الأمل، وكيف تنهض أقوى بعد كل سقوط.",
+    "text_en": "Success is learning how to fall without losing hope, and how to rise stronger after every fall.",
+    "author": "حكمة",
+    "category": "success"
+  },
+  {
+    "id": 94,
+    "text_ar": "كل لحظة صمت تمنحك فرصة لفهم نفسك والعالم من حولك بعمق أكبر.",
+    "text_en": "Every moment of silence gives you an opportunity to understand yourself and the world around you more deeply.",
+    "author": "حكمة",
+    "category": "mind"
+  },
+  {
+    "id": 95,
+    "text_ar": "الحياة الحقيقية ليست فيما تمتلكه، بل فيما تمنحه من تأثير وإلهام لمن حولك.",
+    "text_en": "Real life is not about what you own, but about the impact and inspiration you give to those around you.",
+    "author": "حكمة",
+    "category": "life"
+  },
+  {
+    "id": 96,
+    "text_ar": "القوة ليست في التغلب على الآخرين، بل في التغلب على ضعفك الداخلي وشكوكك.",
+    "text_en": "Strength is not in overcoming others, but in overcoming your inner weakness and doubts.",
+    "author": "حكمة",
+    "category": "self-development"
+  },
+  {
+    "id": 97,
+    "text_ar": "الحرية تعني أن تختار بوعي، أن تتحمل نتائج اختياراتك، وأن تعيش بما يتوافق مع قلبك وعقلك.",
+    "text_en": "Freedom means choosing consciously, bearing the consequences of your choices, and living in accordance with your heart and mind.",
+    "author": "Epictetus",
+    "category": "philosophy"
+  },
+  {
+    "id": 98,
+    "text_ar": "العاطفة الصادقة تظهر في أصعب اللحظات، في دعم من تحب بدون توقع أي مقابل.",
+    "text_en": "True emotion shows in the hardest moments, in supporting those you love without expecting anything in return.",
+    "author": "حكمة",
+    "category": "love"
+  },
+  {
+    "id": 99,
+    "text_ar": "التحديات ليست عائقًا، بل فرصة لاكتشاف قدراتك الخفية وإطلاق إمكانياتك الكامنة.",
+    "text_en": "Challenges are not obstacles, but opportunities to discover your hidden abilities and unleash your potential.",
+    "author": "حكمة",
+    "category": "self-development"
+  },
+  {
+    "id": 100,
+    "text_ar": "الحياة مليئة بالاختيارات، ومن يختار بوعي يخلق لنفسه مسارًا مليئًا بالمعنى والإبداع.",
+    "text_en": "Life is full of choices, and those who choose consciously create a path filled with meaning and creativity.",
+    "author": "حكمة",
+    "category": "life"
+  },
+{
+    "id": 101,
+    "text_ar": "الإنسان ليس من يقاس بما يمتلكه، بل بما يستطيع أن يمنحه للعالم من فهم ووعي وحكمة.",
+    "text_en": "A person is not measured by what they own, but by what they can give the world in understanding, awareness, and wisdom.",
+    "author": "حكمة",
+    "category": "wisdom"
+  },
+  {
+    "id": 102,
+    "text_ar": "كل لحظة من حياتك هي فرصة لإعادة اكتشاف نفسك، وتعلم شيء جديد، وتوسيع آفاقك نحو الأفضل.",
+    "text_en": "Every moment of your life is an opportunity to rediscover yourself, learn something new, and expand your horizons for the better.",
+    "author": "حكمة",
+    "category": "self-development"
+  },
+  {
+    "id": 103,
+    "text_ar": "العاطفة الحقيقية تظهر عندما تحب بلا شروط، وتسامح بلا حدود، وتبني جسورًا لا يهدمها الزمن.",
+    "text_en": "True emotion appears when you love unconditionally, forgive without limits, and build bridges that time cannot destroy.",
+    "author": "حكمة",
+    "category": "love"
+  },
+  {
+    "id": 104,
+    "text_ar": "الحياة ليست عن تجنب الألم، بل عن معرفة كيف تتجاوز الصعاب لتصبح أقوى وأكثر وعيًا.",
+    "text_en": "Life is not about avoiding pain, but about learning how to overcome hardships to become stronger and more aware.",
+    "author": "حكمة",
+    "category": "life"
+  },
+  {
+    "id": 105,
+    "text_ar": "النجاح الحقيقي هو القدرة على مواجهة الفشل، والتعلم منه، والاستمرار دون أن تفقد شغفك.",
+    "text_en": "True success is the ability to face failure, learn from it, and keep going without losing your passion.",
+    "author": "حكمة",
+    "category": "success"
+  },
+  {
+    "id": 106,
+    "text_ar": "العقل الصافي يرى الفرص في كل أزمة، ويحول العوائق إلى تحديات ملهمة للنمو.",
+    "text_en": "A clear mind sees opportunities in every crisis and turns obstacles into inspiring challenges for growth.",
+    "author": "حكمة",
+    "category": "mind"
+  },
+  {
+    "id": 107,
+    "text_ar": "الشجاعة ليست غياب الخوف، بل القدرة على اتخاذ الخطوة الصحيحة رغم شعورك بالخوف.",
+    "text_en": "Courage is not the absence of fear, but the ability to take the right step despite feeling afraid.",
+    "author": "حكمة",
+    "category": "courage"
+  },
+  {
+    "id": 108,
+    "text_ar": "كل فشل هو درس مقنع يذكرك أن النجاح الحقيقي يحتاج صبرًا ومثابرة وتواضعًا.",
+    "text_en": "Every failure is a compelling lesson reminding you that true success requires patience, perseverance, and humility.",
+    "author": "حكمة",
+    "category": "success"
+  },
+  {
+    "id": 109,
+    "text_ar": "الوعي الذاتي هو المفتاح لفهم الآخرين، وفهم العالم، وفهم القيمة الحقيقية للحياة.",
+    "text_en": "Self-awareness is the key to understanding others, understanding the world, and understanding the true value of life.",
+    "author": "حكمة",
+    "category": "mind"
+  },
+  {
+    "id": 110,
+    "text_ar": "الحياة الحقيقية تبدأ عندما تدرك أنك المسؤول الأول عن سعادتك واختياراتك.",
+    "text_en": "Real life begins when you realize that you are the primary responsible for your happiness and choices.",
+    "author": "حكمة",
+    "category": "self-development"
+  },
+  {
+    "id": 111,
+    "text_ar": "العطاء بلا انتظار مقابل، هو التعبير الحقيقي عن عظمة قلبك ونقاء روحك.",
+    "text_en": "Giving without expecting anything in return is the true expression of the greatness of your heart and purity of your soul.",
+    "author": "حكمة",
+    "category": "wisdom"
+  },
+  {
+    "id": 112,
+    "text_ar": "النجاح لا يقاس بالمال أو الشهرة، بل بالسلام الداخلي الذي تشعر به وأثره في حياتك وحياة الآخرين.",
+    "text_en": "Success is not measured by money or fame, but by the inner peace you feel and its impact on your life and the lives of others.",
+    "author": "حكمة",
+    "category": "success"
+  },
+  {
+    "id": 113,
+    "text_ar": "العقل البشري لا حدود له، وكل فكرة يمكنها أن تصبح واقعًا إذا آمنت بها وعملت عليها بإصرار.",
+    "text_en": "The human mind has no limits, and every idea can become reality if you believe in it and work on it with determination.",
+    "author": "حكمة",
+    "category": "mind"
+  },
+  {
+    "id": 114,
+    "text_ar": "كل تجربة صعبة تمر بها تُضيف قوة وعمقًا لشخصيتك، وتجعل نظرتك للحياة أكثر وضوحًا.",
+    "text_en": "Every difficult experience you go through adds strength and depth to your character, making your perspective on life clearer.",
+    "author": "حكمة",
+    "category": "life"
+  },
+  {
+    "id": 115,
+    "text_ar": "الحرية ليست في الفعل بلا قيود، بل في القدرة على اختيار الطريق الصحيح رغم كل المغريات والعقبات.",
+    "text_en": "Freedom is not in acting without limits, but in the ability to choose the right path despite all temptations and obstacles.",
+    "author": "حكمة",
+    "category": "philosophy"
+  },
+  {
+    "id": 116,
+    "text_ar": "العاطفة الحقيقية هي أن تحب بلا شروط، أن تصبر بلا ضجر، وأن تبقى وفياً للآخرين حتى عندما يغيبون.",
+    "text_en": "True emotion is to love unconditionally, to be patient without weariness, and to remain loyal to others even when they are absent.",
+    "author": "حكمة",
+    "category": "love"
+  },
+  {
+    "id": 117,
+    "text_ar": "كل لحظة صمت تمنحك فرصة لتفكر، لتتأمل، لتعيد ترتيب أفكارك وأهدافك بوضوح أكبر.",
+    "text_en": "Every moment of silence gives you a chance to think, to reflect, and to reorganize your thoughts and goals more clearly.",
+    "author": "حكمة",
+    "category": "mind"
+  },
+  {
+    "id": 118,
+    "text_ar": "النجاح ليس هدفًا نهائيًا، بل رحلة مستمرة، وكل خطوة فيها تعطيك خبرة وفهمًا جديدًا.",
+    "text_en": "Success is not a final goal, but an ongoing journey, and every step gives you new experience and understanding.",
+    "author": "حكمة",
+    "category": "success"
+  },
+  {
+    "id": 119,
+    "text_ar": "القوة الحقيقية تظهر عندما تواجه نفسك ومخاوفك، وليس عندما تسيطر على الآخرين.",
+    "text_en": "True strength appears when you confront yourself and your fears, not when you dominate others.",
+    "author": "حكمة",
+    "category": "self-development"
+  },
+  {
+    "id": 120,
+    "text_ar": "الحياة مليئة بالفرص لمن يملك الشجاعة للمغامرة والتعلم من كل تجربة، مهما كانت صعبة.",
+    "text_en": "Life is full of opportunities for those who have the courage to venture and learn from every experience, no matter how difficult.",
+    "author": "حكمة",
+    "category": "life"
+  },
+{
+    "id": 121,
+    "text_ar": "اعرف نفسك، فهذا هو بداية كل حكمة.",
+    "text_en": "Know thyself; this is the beginning of all wisdom.",
+    "author": "Socrates",
+    "category": "philosophy"
+  },
+  {
+    "id": 122,
+    "text_ar": "العقل الذي لا يسأل يظل أسيرًا للجهل.",
+    "text_en": "The mind that does not question remains a prisoner of ignorance.",
+    "author": "Plato",
+    "category": "mind"
+  },
+  {
+    "id": 123,
+    "text_ar": "الحياة ليست إلا سلسلة من القرارات، وكل قرار يحمل قدرًا من الحرية والمسؤولية.",
+    "text_en": "Life is nothing but a series of decisions, each carrying a measure of freedom and responsibility.",
+    "author": "Jean-Paul Sartre",
+    "category": "life"
+  },
+  {
+    "id": 124,
+    "text_ar": "لا يمكننا أن نعيش السعادة بدون معرفة معنى الألم.",
+    "text_en": "We cannot live happiness without understanding the meaning of suffering.",
+    "author": "Friedrich Nietzsche",
+    "category": "life"
+  },
+  {
+    "id": 125,
+    "text_ar": "العقل هو كل شيء؛ ما تفكر فيه تصبحه.",
+    "text_en": "The mind is everything; what you think, you become.",
+    "author": "Buddha",
+    "category": "mind"
+  },
+  {
+    "id": 126,
+    "text_ar": "القوة الحقيقية ليست في التغلب على الآخرين، بل في السيطرة على النفس.",
+    "text_en": "True strength is not in overpowering others, but in mastering oneself.",
+    "author": "Lao Tzu",
+    "category": "self-development"
+  },
+  {
+    "id": 127,
+    "text_ar": "الصبر هو القوة في مواجهة الصعاب، والحكمة في انتظار الوقت المناسب.",
+    "text_en": "Patience is the strength to face hardships and the wisdom to wait for the right moment.",
+    "author": "Aristotle",
+    "category": "wisdom"
+  },
+  {
+    "id": 128,
+    "text_ar": "السعادة ليست في امتلاك كل شيء، بل في الرضا بما لديك.",
+    "text_en": "Happiness is not in possessing everything, but in being content with what you have.",
+    "author": "Epicurus",
+    "category": "life"
+  },
+  {
+    "id": 129,
+    "text_ar": "التعليم هو السلاح الأقوى الذي يمكنك استخدامه لتغيير العالم.",
+    "text_en": "Education is the most powerful weapon you can use to change the world.",
+    "author": "Nelson Mandela",
+    "category": "knowledge"
+  },
+  {
+    "id": 130,
+    "text_ar": "أكثر الناس حكمة من يعرف حدود معرفته.",
+    "text_en": "The wisest of men is he who knows the limits of his knowledge.",
+    "author": "Confucius",
+    "category": "wisdom"
+  },
+{
+    "id": 131,
+    "text_ar": "ليست الأشياء نفسها التي تزعج الإنسان، بل أفكاره عنها.",
+    "text_en": "It is not things themselves that disturb us, but our opinions about them.",
+    "author": "Epictetus",
+    "category": "philosophy"
+  },
+  {
+    "id": 132,
+    "text_ar": "السعادة ليست غياب المشاكل، بل القدرة على التعامل معها بسلام داخلي.",
+    "text_en": "Happiness is not the absence of problems, but the ability to deal with them with inner peace.",
+    "author": "Dalai Lama",
+    "category": "life"
+  },
+  {
+    "id": 133,
+    "text_ar": "المعرفة الحقيقية تبدأ بالاعتراف بالجهل.",
+    "text_en": "True knowledge begins with the recognition of ignorance.",
+    "author": "Socrates",
+    "category": "knowledge"
+  },
+  {
+    "id": 134,
+    "text_ar": "العقل مثل البستان، ما تزرعه هو ما تحصده.",
+    "text_en": "The mind is like a garden; what you plant is what you will harvest.",
+    "author": "Buddha",
+    "category": "mind"
+  },
+  {
+    "id": 135,
+    "text_ar": "الحرية ليست فعل ما تريد فقط، بل القدرة على اختيار ما هو صائب.",
+    "text_en": "Freedom is not merely doing what you want, but the ability to choose what is right.",
+    "author": "Jean-Jacques Rousseau",
+    "category": "philosophy"
+  },
+  {
+    "id": 136,
+    "text_ar": "العاطفة بلا حكمة قد تكون مؤذية، والحكمة بلا قلب لا قيمة لها.",
+    "text_en": "Emotion without wisdom can be harmful, and wisdom without heart has no value.",
+    "author": "Aristotle",
+    "category": "wisdom"
+  },
+  {
+    "id": 137,
+    "text_ar": "النجاح الحقيقي هو أن تكون وفياً لنفسك وقيمك مهما كانت التحديات.",
+    "text_en": "True success is to remain faithful to yourself and your values, no matter the challenges.",
+    "author": "Confucius",
+    "category": "success"
+  },
+  {
+    "id": 138,
+    "text_ar": "أعظم قوة يمتلكها الإنسان هي السيطرة على أفكاره ومشاعره.",
+    "text_en": "The greatest power a person has is control over their thoughts and emotions.",
+    "author": "Lao Tzu",
+    "category": "self-development"
+  },
+  {
+    "id": 139,
+    "text_ar": "الصبر هو مفتاح الفهم العميق لكل شيء في الحياة.",
+    "text_en": "Patience is the key to deep understanding of everything in life.",
+    "author": "Rumi",
+    "category": "wisdom"
+  },
+  {
+    "id": 140,
+    "text_ar": "الأخلاق ليست مجرد قواعد، بل طريق نحو الحرية الداخلية والسلام النفسي.",
+    "text_en": "Ethics are not just rules, but a path to inner freedom and mental peace.",
+    "author": "Immanuel Kant",
+    "category": "philosophy"
+  },
+  {
+    "id": 141,
+    "text_ar": "لا يمكننا أن نعرف الحياة إلا إذا عرفنا أنفسنا أولاً.",
+    "text_en": "We cannot know life unless we first know ourselves.",
+    "author": "Socrates",
+    "category": "self-development"
+  },
+  {
+    "id": 142,
+    "text_ar": "الحقيقة ليست فيما نراه بالعين، بل فيما نفهمه بعقلنا وقلبنا.",
+    "text_en": "Truth is not in what we see with our eyes, but in what we understand with our mind and heart.",
+    "author": "Plato",
+    "category": "wisdom"
+  },
+  {
+    "id": 143,
+    "text_ar": "الحياة قصيرة جدًا لتقضيها في الكراهية أو الندم، عشها بحب وعطاء.",
+    "text_en": "Life is too short to spend it in hatred or regret; live it with love and giving.",
+    "author": "Buddha",
+    "category": "life"
+  },
+  {
+    "id": 144,
+    "text_ar": "العقل الذي يتحدى نفسه ينمو بلا حدود، أما الذي يرضى بالمعروف يظل صغيراً.",
+    "text_en": "The mind that challenges itself grows without limits, while the one satisfied with the familiar remains small.",
+    "author": "Albert Einstein",
+    "category": "mind"
+  },
+  {
+    "id": 145,
+    "text_ar": "الحب الحقيقي هو أن ترى في الآخر عظمة لا تراها أنت فيه.",
+    "text_en": "True love is to see in another greatness you do not see in yourself.",
+    "author": "Rumi",
+    "category": "love"
+  },
+  {
+    "id": 146,
+    "text_ar": "الحرية تبدأ من القدرة على التحكم بنفسك قبل أن تطالب الآخرين بها.",
+    "text_en": "Freedom begins with the ability to control yourself before demanding it from others.",
+    "author": "Epictetus",
+    "category": "philosophy"
+  },
+  {
+    "id": 147,
+    "text_ar": "المعرفة بدون تطبيق لا قيمة لها، والفعل بدون فهم قد يكون خطيرًا.",
+    "text_en": "Knowledge without application has no value, and action without understanding can be dangerous.",
+    "author": "Confucius",
+    "category": "knowledge"
+  },
+  {
+    "id": 148,
+    "text_ar": "الشجاعة ليست فقط مواجهة الخطر، بل مواجهة الحقيقة حتى لو كانت مؤلمة.",
+    "text_en": "Courage is not just facing danger, but facing the truth even if it is painful.",
+    "author": "Aristotle",
+    "category": "courage"
+  },
+  {
+    "id": 149,
+    "text_ar": "النجاح لا يقاس بما تحققه لنفسك، بل بما تتركه كأثر إيجابي في حياة الآخرين.",
+    "text_en": "Success is not measured by what you achieve for yourself, but by the positive impact you leave in others' lives.",
+    "author": "Dalai Lama",
+    "category": "success"
+  },
+  {
+    "id": 150,
+    "text_ar": "الحياة مليئة بالفرص، ولكن الحكمة هي أن تعرف أيها يستحق العناء وأيها يمر مرور الكرام.",
+    "text_en": "Life is full of opportunities, but wisdom is knowing which ones are worth the effort and which ones can pass by.",
+    "author": "Socrates",
+    "category": "wisdom"
+  },
+{
+    "id": 151,
+    "text_ar": "ابدأ كل يوم بعزم جديد، ولا تسمح للأخطاء الماضية أن تُثنيك عن متابعة أهدافك.",
+    "text_en": "Start each day with renewed determination, and do not let past mistakes deter you from pursuing your goals.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 152,
+    "text_ar": "العقبات ليست لإيقافك، بل لتعليمك كيفية القوة، الصبر، والإصرار على النجاح.",
+    "text_en": "Obstacles are not meant to stop you, but to teach you strength, patience, and persistence toward success.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 153,
+    "text_ar": "كل لحظة فراغ هي فرصة لتطوير نفسك، فاستثمرها في التعلم، القراءة، أو ممارسة هواية مفيدة.",
+    "text_en": "Every free moment is an opportunity to develop yourself, so invest it in learning, reading, or pursuing a useful hobby.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 154,
+    "text_ar": "لا تنتظر الظروف المثالية، بل اخلقها بنفسك وابدأ الرحلة خطوة بخطوة.",
+    "text_en": "Do not wait for perfect conditions; create them yourself and start the journey step by step.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 155,
+    "text_ar": "الفشل هو معلمك الأكثر صدقًا، فهو يكشف نقاط ضعفك ويعلمك كيف تتحسن باستمرار.",
+    "text_en": "Failure is your most honest teacher; it reveals your weaknesses and teaches you how to improve continuously.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 156,
+    "text_ar": "كل يوم جديد فرصة لتصبح نسخة أفضل من نفسك، فلا تضيع هذه الفرصة في التردد أو الخوف.",
+    "text_en": "Each new day is an opportunity to become a better version of yourself, so do not waste it in hesitation or fear.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 157,
+    "text_ar": "النجاح ليس لمن لا يسقط، بل لمن ينهض بعد كل سقوط ويواصل التقدم بلا توقف.",
+    "text_en": "Success belongs not to those who never fall, but to those who rise after every fall and keep moving forward relentlessly.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 158,
+    "text_ar": "لا تقارن نفسك بالآخرين، بل قِس تقدمك بما كنت عليه بالأمس، واستمر في التحسين الذاتي.",
+    "text_en": "Do not compare yourself to others; measure your progress by who you were yesterday, and keep improving yourself.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 159,
+    "text_ar": "الأحلام الكبيرة تحتاج عزيمة أكبر، فلا تدع الشكوك الصغيرة توقفك عن تحقيق المستحيل.",
+    "text_en": "Big dreams require even bigger determination; do not let small doubts stop you from achieving the impossible.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 160,
+    "text_ar": "العمل المستمر هو المفتاح لتحقيق الأهداف، فكل جهد صغير اليوم سيصبح نجاحًا كبيرًا غدًا.",
+    "text_en": "Consistent effort is the key to achieving goals; every small effort today will become great success tomorrow.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 161,
+    "text_ar": "التحديات هي فرص مخفية، ومن يتعلم مواجهتها يكتشف إمكانياته الحقيقية.",
+    "text_en": "Challenges are hidden opportunities, and those who learn to face them discover their true potential.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 162,
+    "text_ar": "النجاح يبدأ برؤية واضحة لهدفك، والإيمان التام بقدرتك على الوصول إليه.",
+    "text_en": "Success begins with a clear vision of your goal and full belief in your ability to reach it.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 163,
+    "text_ar": "القدرة على الصبر والتحمل تمنحك القوة للتغلب على أصعب العقبات في الحياة.",
+    "text_en": "The ability to be patient and resilient gives you the strength to overcome life's toughest obstacles.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 164,
+    "text_ar": "التغيير يبدأ من الداخل، وكل خطوة صغيرة نحو التطوير الذاتي تحدث تأثيرًا كبيرًا على حياتك.",
+    "text_en": "Change begins from within, and every small step towards self-improvement creates a significant impact on your life.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 165,
+    "text_ar": "النجاح لا يأتي لمن ينتظر، بل لمن يسعى بلا كلل ويثابر حتى الوصول.",
+    "text_en": "Success does not come to those who wait, but to those who strive tirelessly and persist until they reach it.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 166,
+    "text_ar": "القوة الحقيقية تظهر عندما تواجه مخاوفك وتتحرك رغم الشكوك والضغوط.",
+    "text_en": "True strength appears when you face your fears and act despite doubts and pressures.",
+    "author": "حكمة تحفيزية",
+    "category": "courage"
+  },
+  {
+    "id": 167,
+    "text_ar": "كل نجاح يبدأ بفكرة، وكل فكرة تحتاج إرادة للعمل عليها وتحويلها إلى واقع.",
+    "text_en": "Every success begins with an idea, and every idea requires the will to work on it and turn it into reality.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 168,
+    "text_ar": "الطموح الحقيقي هو أن تسعى لتحسين نفسك يوميًا، لا لإثبات شيء للآخرين.",
+    "text_en": "True ambition is striving to improve yourself daily, not to prove something to others.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 169,
+    "text_ar": "لا تنتظر اللحظة المثالية، بل اصنعها بنفسك وابدأ فورًا.",
+    "text_en": "Do not wait for the perfect moment; create it yourself and start immediately.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 170,
+    "text_ar": "التفاؤل يمنحك القدرة على رؤية الحلول حتى في أصعب المواقف، ويشعل الحافز بداخلك.",
+    "text_en": "Optimism gives you the ability to see solutions even in the toughest situations and ignites motivation within you.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+{
+    "id": 171,
+    "text_ar": "النجاح لا يُقاس بما تحققه مرة واحدة، بل بالقدرة على الاستمرار والمثابرة رغم الفشل.",
+    "text_en": "Success is not measured by what you achieve once, but by the ability to persist and persevere despite failure.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 172,
+    "text_ar": "كل خطوة صغيرة نحو هدفك أهم من الوقوف في مكانك والتمني دون فعل.",
+    "text_en": "Every small step toward your goal is more important than standing still and merely wishing.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 173,
+    "text_ar": "العقبات ليست نهاية الطريق، بل إشارات لتصبح أكثر صلابة وإبداعًا في الحلول.",
+    "text_en": "Obstacles are not the end of the road, but signals to become stronger and more creative in finding solutions.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 174,
+    "text_ar": "التغيير الحقيقي يبدأ من داخل قلبك وعقلك، قبل أن تبحث عنه في الخارج.",
+    "text_en": "True change begins within your heart and mind before you seek it externally.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 175,
+    "text_ar": "لا تدع الخوف من الفشل يمنعك من تجربة الأشياء الجديدة، فكل تجربة تحمل درسًا ثمينًا.",
+    "text_en": "Do not let the fear of failure stop you from trying new things; every experience carries a valuable lesson.",
+    "author": "حكمة تحفيزية",
+    "category": "courage"
+  },
+  {
+    "id": 176,
+    "text_ar": "الصبر والمثابرة هما مفتاح النجاح في أي مسعى، مهما بدا الطريق طويلاً وشاقًا.",
+    "text_en": "Patience and perseverance are the key to success in any endeavor, no matter how long and difficult the path seems.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 177,
+    "text_ar": "العقل الواعي يركز على الحلول، بينما العقل السلبي يظل عالقًا في المشاكل.",
+    "text_en": "The conscious mind focuses on solutions, while the negative mind remains stuck in problems.",
+    "author": "حكمة تحفيزية",
+    "category": "mind"
+  },
+  {
+    "id": 178,
+    "text_ar": "كل لحظة تستثمرها في تطوير نفسك تضيف قيمة لحياتك وحياة من حولك.",
+    "text_en": "Every moment you invest in self-development adds value to your life and the lives of those around you.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 179,
+    "text_ar": "التفكير الإيجابي لا يغير الواقع وحده، لكنه يمنحك القوة لاتخاذ القرارات الصحيحة.",
+    "text_en": "Positive thinking does not change reality by itself, but it gives you the strength to make the right decisions.",
+    "author": "حكمة تحفيزية",
+    "category": "mind"
+  },
+  {
+    "id": 180,
+    "text_ar": "لا تنتظر الوقت المناسب، فاللحظة المناسبة تصنعها أنت بالعزم والعمل.",
+    "text_en": "Do not wait for the right time; the right moment is created by your determination and action.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 181,
+    "text_ar": "النجاح الحقيقي هو القدرة على البقاء ملتزمًا بأهدافك رغم كل صعوبات الحياة.",
+    "text_en": "True success is the ability to remain committed to your goals despite all of life's challenges.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 182,
+    "text_ar": "التعلم المستمر هو السبيل لتطوير نفسك وفتح أبواب جديدة من الفرص والنجاح.",
+    "text_en": "Continuous learning is the way to develop yourself and open new doors of opportunities and success.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 183,
+    "text_ar": "التحديات تصنع الشخصيات القوية، ومن يتقبلها ويتعلم منها يصبح قائدًا لنفسه.",
+    "text_en": "Challenges shape strong personalities, and those who accept and learn from them become leaders of themselves.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 184,
+    "text_ar": "النجاح يبدأ بتحديد هدف واضح، الإيمان بالقدرة على تحقيقه، والعمل بلا كلل.",
+    "text_en": "Success begins with setting a clear goal, believing in your ability to achieve it, and working tirelessly.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 185,
+    "text_ar": "كل تجربة صعبة تواجهها هي فرصة لاكتشاف قوتك الداخلية وتوسيع آفاقك.",
+    "text_en": "Every difficult experience you face is an opportunity to discover your inner strength and expand your horizons.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 186,
+    "text_ar": "القوة الحقيقية ليست في السيطرة على الآخرين، بل في السيطرة على نفسك ومشاعرك.",
+    "text_en": "True strength is not in controlling others, but in mastering yourself and your emotions.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 187,
+    "text_ar": "لا تخف من البداية الصغيرة، فكل خطوة صغيرة تقودك نحو التقدم الكبير.",
+    "text_en": "Do not fear a small start; every small step leads you toward great progress.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 188,
+    "text_ar": "الإصرار هو الجسر بين الأفكار والأهداف، وبين الأحلام والواقع.",
+    "text_en": "Persistence is the bridge between ideas and goals, and between dreams and reality.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 189,
+    "text_ar": "التحفيز الداخلي أقوى من أي عامل خارجي، فهو يحركك نحو التغيير الحقيقي.",
+    "text_en": "Internal motivation is stronger than any external factor; it drives you toward true change.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 190,
+    "text_ar": "النجاح يحتاج إرادة قوية، عقل منظم، وقلب مليء بالشغف والرغبة في التعلم.",
+    "text_en": "Success requires a strong will, an organized mind, and a heart full of passion and desire to learn.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+{
+    "id": 191,
+    "text_ar": "ابدأ يومك بوضوح هدفك، فالعقل المركّز يحقق ما يعجز عنه المتشتت.",
+    "text_en": "Start your day with a clear goal, for a focused mind achieves what a distracted one cannot.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 192,
+    "text_ar": "التحدي ليس أن تبدأ، بل أن تواصل عندما يضعف الحماس ويظهر التعب.",
+    "text_en": "The challenge is not to start, but to continue when enthusiasm fades and fatigue sets in.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 193,
+    "text_ar": "كل فشل هو درس، وكل درس يزيد من قوة إرادتك ووضوح رؤيتك.",
+    "text_en": "Every failure is a lesson, and every lesson increases your willpower and clarity of vision.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 194,
+    "text_ar": "كن الشخص الذي يخلق فرصه بدل أن ينتظرها، فالحياة لا تمنحك شيئًا مجانًا.",
+    "text_en": "Be the person who creates their own opportunities instead of waiting for them, as life gives nothing for free.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 195,
+    "text_ar": "الإصرار على التعلم المستمر هو ما يميز الناجحين عن أولئك الذين يقفون عند أول عقبة.",
+    "text_en": "The insistence on continuous learning is what distinguishes the successful from those who stop at the first obstacle.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 196,
+    "text_ar": "العقبات ليست لإيقافك، بل لتعليمك كيف تصبح أكثر ذكاءً ومرونة في التعامل مع الحياة.",
+    "text_en": "Obstacles are not meant to stop you, but to teach you how to become smarter and more flexible in dealing with life.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 197,
+    "text_ar": "النجاح الحقيقي هو أن تكون فخورًا بالتقدم الذي أحرزته، مهما كان صغيرًا بالنسبة للآخرين.",
+    "text_en": "True success is to be proud of the progress you have made, no matter how small it may seem to others.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 198,
+    "text_ar": "لا تنتظر التغيير من الآخرين، فالقوة الحقيقية تبدأ عندما تغير نفسك أولًا.",
+    "text_en": "Do not wait for change from others; true power begins when you change yourself first.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 199,
+    "text_ar": "كل يوم هو صفحة جديدة، والأفعال التي تقوم بها اليوم تصنع فصول مستقبلك.",
+    "text_en": "Every day is a new page, and the actions you take today write the chapters of your future.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 200,
+    "text_ar": "التفاؤل هو الوقود الذي يحركك للأمام عندما يبدو الطريق مظلمًا، فاحتفظ به دائمًا.",
+    "text_en": "Optimism is the fuel that moves you forward when the path seems dark, so always keep it.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 201,
+    "text_ar": "التغيير الكبير يبدأ بخطوات صغيرة ثابتة، فلا تقلل من قوة البداية البسيطة.",
+    "text_en": "Great change begins with small, consistent steps; never underestimate the power of a simple start.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 202,
+    "text_ar": "النجاح لا يتحقق بالصدفة، بل بالتخطيط الدقيق والعمل المتواصل والإيمان بالقدرة على الوصول.",
+    "text_en": "Success is not achieved by chance, but through careful planning, continuous work, and belief in your ability to reach it.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 203,
+    "text_ar": "كل تحدٍ تواجهه يعلمك درسًا عن نفسك وعن قدراتك التي لم تكن تعرفها من قبل.",
+    "text_en": "Every challenge you face teaches you a lesson about yourself and your abilities you never knew before.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 204,
+    "text_ar": "الأفعال اليومية الصغيرة تصنع فرقًا كبيرًا مع مرور الوقت، فلا تقلل من تأثيرها.",
+    "text_en": "Small daily actions make a big difference over time, so never underestimate their impact.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 205,
+    "text_ar": "النجاح يحتاج لرؤية واضحة، إرادة حديدية، وصبر بلا حدود أمام الصعاب.",
+    "text_en": "Success requires a clear vision, iron will, and limitless patience in the face of difficulties.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 206,
+    "text_ar": "الثقة بالنفس هي القدرة على التحرك نحو أهدافك رغم كل الشكوك والانتقادات.",
+    "text_en": "Self-confidence is the ability to move toward your goals despite all doubts and criticisms.",
+    "author": "حكمة تحفيزية",
+    "category": "self-development"
+  },
+  {
+    "id": 207,
+    "text_ar": "كل إنجاز يبدأ بالفكرة، وكل فكرة تحتاج الشجاعة والإرادة لتحويلها إلى حقيقة.",
+    "text_en": "Every achievement starts with an idea, and every idea requires courage and will to turn it into reality.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 208,
+    "text_ar": "لا تسمح للفشل أن يعرفك، بل اجعله معلمك ومرشدك نحو النجاح القادم.",
+    "text_en": "Do not let failure define you; let it be your teacher and guide toward the next success.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+  {
+    "id": 209,
+    "text_ar": "التفكير الإيجابي لا يغير الواقع، لكنه يغير طريقة تعاملك مع الواقع ويقوي فرص نجاحك.",
+    "text_en": "Positive thinking does not change reality, but it changes the way you deal with it and strengthens your chances of success.",
+    "author": "حكمة تحفيزية",
+    "category": "mind"
+  },
+  {
+    "id": 210,
+    "text_ar": "المثابرة هي التي تحول الطموح إلى حقيقة، والأحلام إلى إنجاز ملموس.",
+    "text_en": "Persistence is what turns ambition into reality and dreams into tangible accomplishments.",
+    "author": "حكمة تحفيزية",
+    "category": "motivation"
+  },
+{
+    "id": 211,
+    "text_ar": "الحياة ليست مجرد الأيام التي نعيشها، بل اللحظات التي تجعلنا نشعر بالمعنى والغاية.",
+    "text_en": "Life is not just the days we live, but the moments that make us feel purpose and meaning.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 212,
+    "text_ar": "الأوقات الصعبة تكشف عن أعماق قوتك، وعن القدر الحقيقي لمرونتك وقدرتك على التكيف.",
+    "text_en": "Difficult times reveal the depths of your strength and the true extent of your resilience and adaptability.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 213,
+    "text_ar": "السعادة ليست هدفًا بعيد المنال، بل هي طريقة ترى بها حياتك، وكيف تختار التعامل مع كل يوم.",
+    "text_en": "Happiness is not a distant goal; it is the way you see your life and how you choose to approach each day.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 214,
+    "text_ar": "النجاح في الحياة لا يقاس بما تملك، بل بما تمنحه للآخرين من معرفة وحب وإلهام.",
+    "text_en": "Success in life is not measured by what you possess, but by what you give others in knowledge, love, and inspiration.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 215,
+    "text_ar": "كل تجربة، مهما كانت مؤلمة، هي درس يضيف عمقًا لحكمتك ويصقل شخصيتك.",
+    "text_en": "Every experience, no matter how painful, is a lesson that adds depth to your wisdom and shapes your character.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 216,
+    "text_ar": "لا تبحث عن حياة مثالية، بل اجعل حياتك ذات معنى عبر العلاقات، التعلم، والنمو المستمر.",
+    "text_en": "Do not seek a perfect life; instead, make your life meaningful through relationships, learning, and continuous growth.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 217,
+    "text_ar": "الوقت الذي تهدره في القلق لا يعيد الماضي ولا يغير المستقبل، لكنه يسرق منك الحاضر.",
+    "text_en": "Time wasted worrying neither restores the past nor changes the future, but it steals from your present.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 218,
+    "text_ar": "الحياة رحلة، والنجاح الحقيقي هو أن تجد السلام الداخلي أثناء السير في الطريق، لا فقط عند الوصول.",
+    "text_en": "Life is a journey, and true success is finding inner peace along the way, not just upon arrival.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 219,
+    "text_ar": "أحيانًا تكون أصعب اللحظات في حياتك هي التي تفتح لك أبواب الحكمة التي لم تكن تراها من قبل.",
+    "text_en": "Sometimes the hardest moments in your life are the ones that open doors to wisdom you could not see before.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 220,
+    "text_ar": "الحياة قصيرة جدًا لتضيعها في الندم أو الكراهية؛ تعلم أن تحب، تغفر، وتتحرك للأمام.",
+    "text_en": "Life is too short to waste on regret or hatred; learn to love, forgive, and move forward.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 221,
+    "text_ar": "القيمة الحقيقية للحياة ليست في طولها، بل في عمق تجاربك ومدى تأثيرك الإيجابي على من حولك.",
+    "text_en": "The true value of life is not in its length, but in the depth of your experiences and the positive impact you have on those around you.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 222,
+    "text_ar": "لا تخف من التغيير، فهو السبيل الوحيد لاكتشاف إمكانياتك الحقيقية والنمو الداخلي.",
+    "text_en": "Do not fear change; it is the only path to discovering your true potential and inner growth.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 223,
+    "text_ar": "اللحظات البسيطة التي تعيشها بوعي هي التي تصنع عمقًا لا يُنسى في حياتك.",
+    "text_en": "The simple moments you live consciously are what create unforgettable depth in your life.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 224,
+    "text_ar": "الحياة لا تنتظر أحدًا، فكل ثانية تمر تحمل فرصًا للنمو، التعلم، والحب.",
+    "text_en": "Life waits for no one; every passing second carries opportunities for growth, learning, and love.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 225,
+    "text_ar": "التحديات العميقة تصنع شخصيات لا تُقهر، وتجعل القلوب أكثر مرونة وقوة.",
+    "text_en": "Deep challenges create unconquerable personalities and make hearts more resilient and strong.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 226,
+    "text_ar": "القوة الحقيقية في الحياة ليست في التغلب على الآخرين، بل في التغلب على ضعفك الداخلي وشكوكك.",
+    "text_en": "True strength in life is not in overcoming others, but in overcoming your inner weakness and doubts.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 227,
+    "text_ar": "لا تركز على ما فقدته، بل على ما يمكنك بناءه اليوم من قيمة ومعنى.",
+    "text_en": "Do not focus on what you have lost, but on what you can build today of value and meaning.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 228,
+    "text_ar": "كل يوم هو فرصة لتكون نسخة أكثر حكمة وصدقًا من نفسك، فاستغل كل لحظة بحكمة.",
+    "text_en": "Every day is an opportunity to be a wiser and more authentic version of yourself; make the most of every moment wisely.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 229,
+    "text_ar": "القلب الذي يعرف المغفرة يعيش حياة أخف، أهدأ، وأكثر عمقًا من القلب الذي يحمل الضغينة.",
+    "text_en": "The heart that knows forgiveness lives a lighter, calmer, and deeper life than the heart that harbors resentment.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 230,
+    "text_ar": "العمق في الحياة لا يُقاس بعدد الأيام، بل بمدى إدراكك لمعنى كل تجربة وخبرة.",
+    "text_en": "Depth in life is not measured by the number of days, but by how much you comprehend the meaning of each experience and lesson.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+{
+    "id": 231,
+    "text_ar": "الحياة ليست مجرد لحظات تمر، بل سلسلة من التجارب التي تشكّل شخصيتك، تعلمك الصبر، وتمنحك عمق الرؤية. كل موقف صعب تمر به اليوم، هو حجر أساس لقوة الغد.",
+    "text_en": "Life is not merely passing moments, but a series of experiences that shape your character, teach you patience, and grant you depth of vision. Every difficult moment you endure today is a cornerstone for tomorrow's strength.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 232,
+    "text_ar": "في كثير من الأحيان، نجد أنفسنا متعبين من الحياة، لكن تلك المعاناة هي التي تكشف لنا عن مدى مرونتنا الداخلية، وعن قدرتنا على الوقوف بعد السقوط أكثر حكمة وقوة.",
+    "text_en": "Often, we find ourselves weary of life, but that suffering is what reveals our inner resilience and our ability to rise after a fall wiser and stronger.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 233,
+    "text_ar": "الحياة لا تعطيك الإجابات دائمًا، لكنها تمنحك الدروس. التعثر ليس نهاية الطريق، بل بداية لفهم أعمق لذاتك وقدرتك على التعامل مع الغموض.",
+    "text_en": "Life does not always give you answers, but it grants lessons. Stumbling is not the end of the road, but the beginning of a deeper understanding of yourself and your capacity to navigate uncertainty.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 234,
+    "text_ar": "في لحظات الصمت والوحدة، تدرك الحقيقة عن نفسك وعن الآخرين. التجارب التي تبدو مؤلمة هي في الواقع مرآة تصقل روحك وتزيد من عمق فهمك للعالم.",
+    "text_en": "In moments of silence and solitude, you realize truths about yourself and others. Experiences that seem painful are, in reality, a mirror that sharpens your spirit and deepens your understanding of the world.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 235,
+    "text_ar": "اللحظات الأكثر تأثيرًا في حياتنا ليست تلك التي نعيشها بسهولة، بل التي نواجه فيها الألم، الخوف، أو الفقد، ونتعلم الاستمرار رغم كل شيء.",
+    "text_en": "The most impactful moments in our lives are not those we live easily, but those where we confront pain, fear, or loss, and learn to keep going despite it all.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 236,
+    "text_ar": "الحياة رحلة طويلة مليئة بالمفارقات؛ حين تفقد شيئًا تعتقد أنه أساسي، قد تكتشف بديله الذي يحمل لك معنى أعمق وأكثر ثراءً.",
+    "text_en": "Life is a long journey full of paradoxes; when you lose something you consider essential, you may discover its replacement carries deeper and richer meaning.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 237,
+    "text_ar": "التجارب الصعبة تكشف عن الجوانب التي لم نكن نعرفها في أنفسنا، وتعلّمنا أن القوة ليست بعدم الشعور بالألم، بل في القدرة على التحمل والنمو من خلاله.",
+    "text_en": "Difficult experiences reveal aspects of ourselves we did not know and teach us that strength is not in feeling no pain, but in the ability to endure and grow through it.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 238,
+    "text_ar": "النجاة في الحياة ليست لمن يمتلك أقل الألم، بل لمن يملك القدرة على تحويل الألم إلى وعي ومعرفة، والفشل إلى خبرة.",
+    "text_en": "Survival in life is not for those who experience the least pain, but for those who have the ability to transform pain into awareness and knowledge, and failure into experience.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 239,
+    "text_ar": "لا تبحث عن السعادة في الخارج، فهي غالبًا نتيجة فهمك لعمق الحياة، تقبلك للتقلبات، وقدرتك على استيعاب الدروس التي تأتيك.",
+    "text_en": "Do not seek happiness externally; it is often the result of understanding the depth of life, accepting its fluctuations, and your ability to absorb the lessons it offers.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 240,
+    "text_ar": "الأيام التي تبدو عادية في ظاهرها تحمل أحيانًا أهم الدروس؛ التأمل في البساطة والهدوء يكشف عن أسرار الحياة التي يغفلها الكثيرون.",
+    "text_en": "The days that seem ordinary on the surface sometimes carry the most important lessons; reflecting on simplicity and calmness reveals the secrets of life many overlook.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+{
+    "id": 241,
+    "text_ar": "الحياة مليئة بالطرق المتشعبة، وكل اختيار تقوم به اليوم يصنع عالمك غدًا. التردد قد يجعلك تفقد الفرص، والإقدام يمنحك خبرة لا تُقدّر بثمن.",
+    "text_en": "Life is full of branching paths, and every choice you make today shapes your world tomorrow. Hesitation may make you miss opportunities, while courage gives you invaluable experience.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 242,
+    "text_ar": "النجاح الحقيقي ليس في الوصول بسرعة، بل في الاستمتاع برحلة التعلم والنمو التي تصنع شخصيتك على طول الطريق.",
+    "text_en": "True success is not in reaching quickly, but in enjoying the journey of learning and growth that shapes your character along the way.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 243,
+    "text_ar": "الألم الذي تشعر به اليوم قد يكون بذرة لحكمة غدًا؛ فلا تهرب من التجربة، بل استوعبها وتعلم منها.",
+    "text_en": "The pain you feel today may be the seed of tomorrow's wisdom; do not flee the experience, but absorb it and learn from it.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 244,
+    "text_ar": "في أعمق لحظات الوحدة، غالبًا ما نجد أنفسنا، وندرك أن فهمنا لأنفسنا هو مفتاح فهم العالم من حولنا.",
+    "text_en": "In the deepest moments of solitude, we often find ourselves, realizing that understanding ourselves is the key to understanding the world around us.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 245,
+    "text_ar": "اللحظات الصعبة تكشف عن خفايا شخصيتنا، وتعلمنا أن المرونة الحقيقية ليست في القوة الجسدية، بل في القدرة على التحمل والنمو رغم كل شيء.",
+    "text_en": "Difficult moments reveal the hidden aspects of our character, teaching us that true resilience is not physical strength but the ability to endure and grow despite everything.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 246,
+    "text_ar": "الحياة لا تمنحك دائمًا ما تتوقعه، لكنها دائمًا تمنحك ما تحتاجه لتصبح الشخص الذي يجب أن تكونه.",
+    "text_en": "Life does not always give you what you expect, but it always gives you what you need to become the person you are meant to be.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 247,
+    "text_ar": "التجارب العميقة تعلمك أن القوة ليست في تجنب الألم، بل في مواجهته وفهم رسالته، ثم المضي قدمًا بثقة أكبر.",
+    "text_en": "Profound experiences teach you that strength is not in avoiding pain, but in facing it, understanding its message, and moving forward with greater confidence.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 248,
+    "text_ar": "اللحظات التي تبدو فوضوية أو بلا معنى غالبًا ما تحمل البذور لفرص نادرة، إذا كنت مستعدًا للنظر بعمق واستخلاص الحكمة.",
+    "text_en": "Moments that seem chaotic or meaningless often carry the seeds of rare opportunities if you are ready to look deeply and extract wisdom.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 249,
+    "text_ar": "العيش بحكمة يعني أن تتقبل الماضي، تتعلم من الحاضر، وتخطط للمستقبل دون أن يفقدك ذلك جمال اللحظة الحالية.",
+    "text_en": "Living wisely means accepting the past, learning from the present, and planning for the future without losing the beauty of the current moment.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 250,
+    "text_ar": "في كل لحظة صعبة، تذكر أن الحياة تُقاس بما تتعلمه وتتغير من أجله، وليس بما يحدث لك بلا فائدة.",
+    "text_en": "In every difficult moment, remember that life is measured by what you learn and change for, not by what happens to you without purpose.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+{
+    "id": 251,
+    "text_ar": "الحياة ليست مجرد أحداث تحدث لنا، بل الطريقة التي نستوعب بها هذه الأحداث ونتعامل معها، هي التي تحدد قيمة تجربتنا وعمق فهمنا.",
+    "text_en": "Life is not merely events that happen to us; it is the way we comprehend these events and respond to them that determines the value of our experience and depth of understanding.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 252,
+    "text_ar": "كل لحظة شعرت فيها بالضياع، كانت فرصة لتكتشف قدراتك المخفية، وتتعلم أن الطريق إلى الحكمة غالبًا يكون عبر الفوضى وعدم اليقين.",
+    "text_en": "Every moment you felt lost was an opportunity to discover hidden strengths and learn that the path to wisdom often goes through chaos and uncertainty.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 253,
+    "text_ar": "الوقت الذي تبدده في التفكير بالماضي أو القلق من المستقبل يسرق منك فرصة أن تعيش الحياة بعمق ووعي اليوم.",
+    "text_en": "Time wasted dwelling on the past or worrying about the future steals from you the opportunity to live life with depth and awareness today.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 254,
+    "text_ar": "الأشخاص الذين يبدون أقوياء في الحياة غالبًا ما تحمل تجاربهم الألم والخوف، وتعلموا كيف يحولون هذه التجارب إلى فهم أعمق وقوة داخلية.",
+    "text_en": "Those who appear strong in life often carry experiences of pain and fear, learning how to transform these experiences into deeper understanding and inner strength.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 255,
+    "text_ar": "الحياة تمنحك دروسًا بأساليب مختلفة؛ من الصمت، من الفقد، ومن التحديات، وكل درس هو خطوة نحو نضج أعمق وفهم أوسع للعالم.",
+    "text_en": "Life gives you lessons in different ways; through silence, loss, and challenges, and each lesson is a step toward deeper maturity and broader understanding of the world.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 256,
+    "text_ar": "أحيانًا يكون السقوط في الحياة هو ما يجعلك تكتشف مدى قدرتك على النهوض بقوة أكبر، والتعامل مع المستقبل بوعي وحكمة.",
+    "text_en": "Sometimes falling in life is what makes you realize your capacity to rise stronger and approach the future with awareness and wisdom.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 257,
+    "text_ar": "لا تنتظر أن تمنحك الحياة كل شيء جاهزًا، بل ابحث عن الدروس المخفية في كل تجربة، فهي التي تصنع الشخص الذي ستصبحه.",
+    "text_en": "Do not wait for life to give you everything ready-made; instead, seek the hidden lessons in every experience, as they shape the person you will become.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 258,
+    "text_ar": "العمق في الحياة يأتي عندما تتعلم أن ترى الجمال في اللحظات الصغيرة، وأن تعطي لكل تجربة قيمتها رغم صعوبتها.",
+    "text_en": "Depth in life comes when you learn to see beauty in small moments and give each experience its value despite its difficulty.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 259,
+    "text_ar": "الحياة الحقيقية تبدأ عندما تتوقف عن محاولة السيطرة على كل شيء، وتتعلم كيف تعيش بمرونة مع ما هو خارج إرادتك.",
+    "text_en": "True life begins when you stop trying to control everything and learn how to live flexibly with what is beyond your control.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 260,
+    "text_ar": "الخبرة ليست في عدد السنوات التي عشتها، بل في مدى قدرتك على استخلاص الحكمة من كل لحظة، وكيفية تطبيقها في حياتك اليومية.",
+    "text_en": "Experience is not measured by the number of years you have lived, but by your ability to extract wisdom from each moment and apply it in your daily life.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+{
+    "id": 261,
+    "text_ar": "الحياة رحلة لا تنتهي من التعلم، والفهم الحقيقي يأتي عندما تتوقف عن مجرد البحث عن الراحة وتبدأ في مواجهة تحدياتك بشجاعة.",
+    "text_en": "Life is an endless journey of learning, and true understanding comes when you stop merely seeking comfort and start facing your challenges with courage.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 262,
+    "text_ar": "أكثر اللحظات قيمة هي تلك التي تعيشها بوعي كامل، حيث تشعر بكل شعور، وتدرك معنى كل تجربة، مهما كانت صعبة.",
+    "text_en": "The most valuable moments are those you live with full awareness, feeling every emotion and understanding the meaning of every experience, no matter how difficult.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 263,
+    "text_ar": "الصعوبات التي تواجهك ليست عقبة، بل مرآة تعكس قوتك الداخلية وقدرتك على التحمل والتطور.",
+    "text_en": "The difficulties you face are not obstacles, but mirrors reflecting your inner strength and ability to endure and grow.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 264,
+    "text_ar": "النجاح الحقيقي ليس في الوصول إلى القمة، بل في كيفية عيشك للرحلة وتعلمك من كل سقطة وكل لحظة فشل.",
+    "text_en": "True success is not reaching the summit, but how you live the journey and learn from every fall and every moment of failure.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 265,
+    "text_ar": "في كل مرة تواجه الخوف، تكبر روحك، وتتعلم أن الشجاعة ليست غياب الخوف، بل القدرة على التحرك رغم وجوده.",
+    "text_en": "Every time you confront fear, your spirit grows, and you learn that courage is not the absence of fear, but the ability to move forward despite it.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 266,
+    "text_ar": "التجارب التي تبدو مؤلمة هي في الواقع فرص لتطوير قدرتك على الصبر، والوعي، وفهم العالم من حولك بشكل أعمق.",
+    "text_en": "Experiences that seem painful are actually opportunities to develop your patience, awareness, and deeper understanding of the world around you.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 267,
+    "text_ar": "لا تحاول الهروب من الصعاب، فالعيش الحقيقي يكمن في مواجهة التحديات وتحويلها إلى دروس تبني شخصيتك وقوتك الداخلية.",
+    "text_en": "Do not try to escape difficulties; true living lies in facing challenges and turning them into lessons that build your character and inner strength.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 268,
+    "text_ar": "الهدوء الداخلي ليس غياب التحديات، بل القدرة على الاحتفاظ بالسلام الداخلي رغم كل الصعاب الخارجية.",
+    "text_en": "Inner calm is not the absence of challenges, but the ability to maintain inner peace despite all external hardships.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 269,
+    "text_ar": "كل تجربة صعبة تمر بها تضيف طبقة من الحكمة إلى روحك، وتجعلك ترى الحياة من منظور أوسع وأعمق.",
+    "text_en": "Every difficult experience adds a layer of wisdom to your soul, allowing you to see life from a broader and deeper perspective.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 270,
+    "text_ar": "النجاح ليس في التخلص من العقبات، بل في تطوير القدرة على التعامل معها بشكل يضيف قيمة لحياتك ولمن حولك.",
+    "text_en": "Success is not in eliminating obstacles, but in developing the ability to handle them in a way that adds value to your life and those around you.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 271,
+    "text_ar": "العيش بوعي يعني أن تدرك أن كل لحظة تحمل درسًا، وأن كل تجربة مهما كانت صعبة تشكل حجرًا في بناء شخصيتك.",
+    "text_en": "Living consciously means realizing that every moment carries a lesson, and every experience, no matter how hard, forms a building block in shaping your character.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 272,
+    "text_ar": "القلوب القوية ليست تلك التي لم تتألم، بل تلك التي تحمل الألم، تتعلم منه، وتستمر في الحب والثقة بالحياة.",
+    "text_en": "Strong hearts are not those that never feel pain, but those that carry pain, learn from it, and continue to love and trust in life.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 273,
+    "text_ar": "الوعي بالذات هو المفتاح لفهم الحياة؛ عندما تعرف نفسك جيدًا، تستطيع أن تختار الطريق الذي يمنح حياتك معنى حقيقيًا.",
+    "text_en": "Self-awareness is the key to understanding life; when you know yourself well, you can choose the path that gives your life true meaning.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 274,
+    "text_ar": "لا تخف من الفشل أو الخطأ، فكل تجربة تعلمك درسًا فريدًا لا يمكن الحصول عليه إلا من خلال التجربة المباشرة.",
+    "text_en": "Do not fear failure or mistakes, for every experience teaches a unique lesson that can only be gained through direct experience.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 275,
+    "text_ar": "أحيانًا يكون الصمت أكثر حكمة من الكلام، فهو يعطيك فرصة للتفكير بعمق، وملاحظة تفاصيل الحياة التي قد تغفل عنها.",
+    "text_en": "Sometimes silence is wiser than words, as it gives you the chance to think deeply and notice life’s details that you might otherwise overlook.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 276,
+    "text_ar": "الحياة الحقيقية ليست في الأيام التي تمر، بل في اللحظات التي تجعل قلبك ينبض بشغف، وروحك تنمو بالإدراك والفهم.",
+    "text_en": "True life is not in the days that pass, but in the moments that make your heart beat with passion and your spirit grow in awareness and understanding.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 277,
+    "text_ar": "العلاقات التي تبنيها والتجارب التي تختبرها هي ما يعطيان لحياتك طعمًا ومعنى حقيقيين، لا مجرد مرور الوقت.",
+    "text_en": "The relationships you build and the experiences you go through are what give your life real flavor and meaning, not just the passage of time.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 278,
+    "text_ar": "لا تنتظر اللحظة المثالية للبدء، فكل لحظة تحمل فرصة لتتعلم، لتجرب، ولتصبح الشخص الذي تريد أن تكونه.",
+    "text_en": "Do not wait for the perfect moment to start; every moment carries an opportunity to learn, to experience, and to become the person you want to be.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 279,
+    "text_ar": "العيش بعمق يعني أن تقبل حقيقة أن الحياة ليست عادلة دائمًا، وأن التحديات جزء من بناء شخصيتك وروحك.",
+    "text_en": "Living deeply means accepting that life is not always fair and that challenges are part of building your character and spirit.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+  {
+    "id": 280,
+    "text_ar": "القوة الحقيقية تأتي من القدرة على الحب، على التعاطف، وعلى الوقوف بثبات رغم الألم والخسارة.",
+    "text_en": "True strength comes from the ability to love, to empathize, and to stand firm despite pain and loss.",
+    "author": "حكمة عميقة",
+    "category": "life"
+  },
+{"id":291,"text_ar":"الحياة ليست مجرد المرور عبر الزمن، بل هي فن استيعاب كل لحظة، ووعي العلاقات العميقة بين الألم والفرح والتغير المستمر في كل شيء.","text_en":"Life is not merely passing through time; it is the art of absorbing every moment and understanding the deep connections between pain, joy, and constant change in everything.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":292,"text_ar":"الفهم الحقيقي للوجود يبدأ عندما ندرك أن كل تجربة، مهما كانت صعبة أو مربكة، تحمل دروسًا قيمة لتطوير وعينا وروحنا.","text_en":"True understanding of existence begins when we realize that every experience, no matter how difficult or confusing, carries valuable lessons for developing our awareness and soul.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":293,"text_ar":"الحرية ليست في القدرة على التحكم في العالم، بل في التحكم بردود أفعالنا على ما يحدث لنا، وفي اختيار كيف نتفاعل مع الحياة.","text_en":"Freedom is not in controlling the world, but in controlling our reactions to what happens and in choosing how we respond to life.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":294,"text_ar":"كل لحظة من التأمل الصادق، وكل تجربة نتجاوز فيها الخوف، تضيف طبقة جديدة من الحكمة إلى روحنا وتجعلنا أكثر وعيًا بالوجود.","text_en":"Every moment of sincere reflection, and every experience where we overcome fear, adds a new layer of wisdom to our soul and makes us more aware of existence.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":295,"text_ar":"الفلسفة الحقيقية للحياة تظهر عندما نبدأ في التساؤل بلا خوف، ونواجه الحقائق مهما كانت مؤلمة، ونواصل البحث عن المعنى.","text_en":"The true philosophy of life emerges when we start questioning without fear, confront truths no matter how painful, and continue seeking meaning.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":296,"text_ar":"الوجود ليس ما يحدث لنا، بل ما نفهمه ونتعلمه من أحداث حياتنا، وكيف نستخدم تلك الدروس لصقل شخصيتنا.","text_en":"Existence is not what happens to us, but what we understand and learn from our life events, and how we use those lessons to shape our character.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":297,"text_ar":"الوعي بالذات هو المفتاح لفهم العالم؛ عندما نعرف أنفسنا، نستطيع إدراك العلاقة بين اختياراتنا وتجاربنا، ونعيش حياة أكثر عمقًا.","text_en":"Self-awareness is the key to understanding the world; when we know ourselves, we can perceive the connection between our choices and experiences, and live a deeper life.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":298,"text_ar":"كل تجربة مؤلمة هي فرصة لإعادة بناء روحنا، وفهم أن الصعاب ليست عقبة بل وسيلة للنمو الداخلي والفهم الأعمق.","text_en":"Every painful experience is an opportunity to rebuild our soul, understanding that hardships are not obstacles but a means for inner growth and deeper comprehension.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":299,"text_ar":"الزمن ليس مجرد تدفق الأيام، بل هو تجربة فلسفية تتشكل من خلال إدراكنا لكل لحظة، وكيفية تعاملنا مع ما يأتينا من تحديات وفرص.","text_en":"Time is not merely the flow of days; it is a philosophical experience shaped by our awareness of every moment and how we handle the challenges and opportunities that come to us.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":300,"text_ar":"الحكمة الحقيقية هي القدرة على رؤية الحقيقة بلا تحيز، وفهم العلاقة بين الألم، الفرح، والفقد، والتعلم من كل لحظة.","text_en":"True wisdom is the ability to see truth without bias, understand the relationship between pain, joy, and loss, and learn from every moment.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":301,"text_ar":"الوجود يعلّمنا أن لا شيء ثابت، وأن كل شيء في تغير مستمر، بما في ذلك مشاعرنا وأفكارنا، وعلينا تقبّل هذا التغير لعيش حياة متوازنة.","text_en":"Existence teaches us that nothing is permanent, and everything is in constant change, including our feelings and thoughts; we must accept this change to live a balanced life.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":302,"text_ar":"النجاح الحقيقي في الحياة ليس في الوصول إلى الهدف فحسب، بل في استيعاب الرحلة وفهم الدروس التي تمنحنا نموًا داخليًا مستمرًا.","text_en":"True success in life is not merely reaching the goal, but in absorbing the journey and understanding the lessons that grant us continuous inner growth.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":303,"text_ar":"التأمل العميق يعلمنا أن اللحظات الصغيرة تحمل قيمة كبرى، وأن الانتباه للتفاصيل يمكن أن يفتح أبوابًا لفهم الحياة على نحو أوسع.","text_en":"Deep reflection teaches us that small moments carry great value, and attention to details can open doors to understanding life on a broader level.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":304,"text_ar":"الحرية الداخلية لا تأتي من عدم مواجهة الصعوبات، بل من القدرة على الحفاظ على توازننا النفسي والروحي مهما كانت الظروف.","text_en":"Inner freedom does not come from avoiding difficulties, but from the ability to maintain our psychological and spiritual balance no matter the circumstances.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":305,"text_ar":"كل تجربة غير مريحة تدعوك لإعادة النظر في قيمك ومعتقداتك، وتعلمك أن الحكمة تنشأ من مواجهة التحديات لا الهروب منها.","text_en":"Every uncomfortable experience invites you to reconsider your values and beliefs, teaching you that wisdom arises from facing challenges, not fleeing from them.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":306,"text_ar":"الوعي الحقيقي هو أن ترى الحياة كما هي، بلا أوهام، وتتقبل الظلام والنور معًا كجزء من التجربة الإنسانية.","text_en":"True awareness is seeing life as it is, without illusions, and accepting both darkness and light together as part of the human experience.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":307,"text_ar":"كل لحظة من التأمل العميق تمنحك فرصة لفهم العلاقة بين الذات والآخرين، وكيف تؤثر اختياراتك في مسار حياتك ومسار حياة من حولك.","text_en":"Every moment of deep reflection grants you the opportunity to understand the relationship between self and others, and how your choices affect your life and the lives of those around you.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":308,"text_ar":"الفلسفة الحقيقية للحياة ليست في التفكير النظري فحسب، بل في القدرة على تطبيق الدروس المستفادة من التجربة اليومية في حياتنا العملية.","text_en":"The true philosophy of life is not just in theoretical thinking, but in the ability to apply lessons learned from daily experience in our practical lives.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":309,"text_ar":"النجاة في الحياة تأتي من القدرة على فهم الغموض والتعايش مع الغموض، وتحويل الشكوك إلى فرص للنمو والفهم الأعمق.","text_en":"Survival in life comes from the ability to understand uncertainty and coexist with it, turning doubts into opportunities for growth and deeper understanding.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":310,"text_ar":"الروح القوية ليست تلك التي لا تشعر بالألم، بل التي تعرف كيف تتحمل الألم، وتستخلص منه حكمة تجعل حياتها أكثر معنى وعمق.","text_en":"A strong soul is not one that feels no pain, but one that knows how to endure it and extract wisdom that makes life more meaningful and profound.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":311,"text_ar":"الحياة فلسفة مستمرة، كل يوم درس جديد، وكل تجربة نافذة لرؤية الذات والعالم من منظور أوسع وأكثر عمقًا.","text_en":"Life is a continuous philosophy; every day is a new lesson, and every experience is a window to see the self and the world from a broader and deeper perspective.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":312,"text_ar":"التأمل في التجارب الماضية يمنحنا فهمًا أعمق للقرارات التي اتخذناها، ويعلّمنا كيف نعيش الحاضر بوعي أكبر ونخطط لمستقبل أفضل.","text_en":"Reflecting on past experiences gives us deeper understanding of the decisions we made and teaches us how to live the present with greater awareness and plan for a better future.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":313,"text_ar":"القوة الحقيقية تأتي من القدرة على مواجهة الفقد، والتغير، والغموض، مع الاحتفاظ بالسلام الداخلي والتوازن النفسي.","text_en":"True strength comes from the ability to face loss, change, and uncertainty while maintaining inner peace and psychological balance.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":314,"text_ar":"كل لحظة صمت وتأمل تمنحك فرصة لإعادة التواصل مع ذاتك، وفهم لماذا شعرت وكيفية التعامل مع المشاعر والتجارب بشكل أعمق.","text_en":"Every moment of silence and reflection gives you a chance to reconnect with yourself, understand why you feel, and how to handle emotions and experiences more profoundly.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":315,"text_ar":"الفلسفة ليست مجرد معرفة، بل هي فن الحياة بوعي، والقدرة على إدراك الدروس في كل تجربة، وتحويل الألم إلى معرفة وحكمة.","text_en":"Philosophy is not merely knowledge; it is the art of living consciously, the ability to perceive lessons in every experience, and transforming pain into insight and wisdom.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":316,"text_ar":"الوجود فلسفة مستمرة، كل لحظة تحمل فرصة لإعادة تقييم الذات، واكتشاف معنى جديد للحياة، وفهم أعمق للعلاقات بيننا وبين العالم.","text_en":"Existence is a continuous philosophy; every moment carries an opportunity to reevaluate the self, discover new meaning in life, and gain deeper understanding of the relationships between us and the world.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":317,"text_ar":"الوعي بالحياة يعني إدراك أن كل تجربة، سواء كانت مؤلمة أو ممتعة، تحمل في طياتها دروسًا للفهم والنمو الداخلي.","text_en":"Awareness of life means realizing that every experience, whether painful or joyful, carries within it lessons for understanding and inner growth.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":318,"text_ar":"الرحلة الفلسفية للحياة تبدأ عندما نتوقف عن البحث عن إجابات جاهزة، ونتعلم أن نطرح الأسئلة الصحيحة ونستكشف الغموض والشكوك.","text_en":"The philosophical journey of life begins when we stop seeking ready-made answers, and learn to ask the right questions and explore uncertainty and doubt.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":319,"text_ar":"القوة الحقيقية ليست في فرض السيطرة على العالم، بل في السيطرة على أنفسنا وفهم كيف يمكننا التكيف والنمو ضمن التغيرات المستمرة.","text_en":"True strength is not in imposing control over the world, but in controlling ourselves and understanding how we can adapt and grow within constant change.","author":"حكمة فلسفية","category":"philosophy"},
+  {"id":320,"text_ar":"كل تجربة صعبة هي فرصة لإعادة اكتشاف الذات، وفهم الأسباب الخفية وراء أفعالنا ومشاعرنا، واستخلاص الحكمة منها.","text_en":"Every difficult experience is an opportunity to rediscover the self, understand the hidden reasons behind our actions and feelings, and extract wisdom from it.","author":"حكمة فلسفية","category":"philosophy"},
+{"id":321,"text_ar":"الحب الحقيقي يبدأ عندما تتقبل نفسك بكل عيوبك، وعندما تستطيع أن تمنح الآخرين نفس الحرية والقبول، تبدأ الحياة تصبح أجمل.","text_en":"True love begins when you accept yourself with all your flaws, and when you can grant others the same freedom and acceptance, life starts to become more beautiful.","author":"حكمة تحفيزية","category":"love"},
+  {"id":322,"text_ar":"التحفيز الحقيقي ينبع من معرفة أن كل خطوة صغيرة تتخذها اليوم تقربك من حلمك، وأن الاستمرارية أهم من السرعة.","text_en":"True motivation comes from knowing that every small step you take today brings you closer to your dream, and consistency is more important than speed.","author":"حكمة تحفيزية","category":"motivation"},
+  {"id":323,"text_ar":"الحياة تزدهر عندما نعيش بشغف، وعندما نحب بصدق، وعندما نؤمن بقدرتنا على تحويل الصعوبات إلى فرص للتطور.","text_en":"Life flourishes when we live with passion, love sincerely, and believe in our ability to turn challenges into opportunities for growth.","author":"حكمة تحفيزية","category":"love"},
+  {"id":324,"text_ar":"الحب الحقيقي لا يضع شروطًا، بل يمنحك القدرة على النمو معًا، على التعلم من الأخطاء، وعلى بناء حياة مشتركة مليئة بالاحترام والتفاهم.","text_en":"True love sets no conditions; it gives you the ability to grow together, learn from mistakes, and build a shared life full of respect and understanding.","author":"حكمة تحفيزية","category":"love"},
+  {"id":325,"text_ar":"كل يوم يحمل فرصة لتكون أفضل نسخة من نفسك، لتحب أكثر، لتبتسم أكثر، ولتتحرك خطوة نحو أحلامك بلا خوف.","text_en":"Every day carries an opportunity to be the best version of yourself, to love more, smile more, and move a step toward your dreams without fear.","author":"حكمة تحفيزية","category":"motivation"},
+  {"id":326,"text_ar":"التحفيز الحقيقي يأتي من معرفة أن الفشل ليس نهاية الطريق، بل درس يمهد الطريق لنجاحات أكبر إذا تعلمت منه.","text_en":"True motivation comes from knowing that failure is not the end, but a lesson paving the way for greater successes if you learn from it.","author":"حكمة تحفيزية","category":"motivation"},
+  {"id":327,"text_ar":"الحب لا يعني الكمال، بل يعني القدرة على رؤية الجمال في عيوب الآخر، والاستمرار في اختيار المشاركة والنمو المشترك.","text_en":"Love does not mean perfection; it means the ability to see beauty in another's flaws and to continue choosing to share and grow together.","author":"حكمة تحفيزية","category":"love"},
+  {"id":328,"text_ar":"أقوى أشكال التحفيز هي تلك التي تنبع من قلبك، من شغفك بالحياة، ومن رغبتك في أن تترك أثرًا إيجابيًا في العالم.","text_en":"The strongest forms of motivation are those that come from your heart, your passion for life, and your desire to leave a positive impact on the world.","author":"حكمة تحفيزية","category":"motivation"},
+  {"id":329,"text_ar":"الحياة بدون حب تشبه زهرة بلا رائحة، والتحفيز بدون شغف يشبه محرك بلا وقود؛ عليك أن تملأ حياتك بكليهما لتعيشها حقًا.","text_en":"Life without love is like a flower without fragrance, and motivation without passion is like an engine without fuel; you must fill your life with both to truly live.","author":"حكمة تحفيزية","category":"love"},
+  {"id":330,"text_ar":"كل تجربة حب، وكل إحباط، وكل نجاح صغير، هي حجر في بناء قلبك وروحك، وتجعل قدرتك على العطاء والنمو أكبر.","text_en":"Every love experience, every disappointment, and every small success is a stone in building your heart and soul, increasing your capacity to give and grow.","author":"حكمة تحفيزية","category":"love"},
+  {"id":331,"text_ar":"لا تنتظر اللحظة المثالية لتبدأ في العيش أو الحب، فالحياة هي اللحظة، والشجاعة تكمن في أن تحب وتتحرك الآن.","text_en":"Do not wait for the perfect moment to start living or loving; life is the moment, and courage lies in loving and moving now.","author":"حكمة تحفيزية","category":"love"},
+  {"id":332,"text_ar":"التحفيز يأتي عندما تدرك أن كل يوم هو فرصة جديدة لإحداث فرق، لاتباع شغفك، ولتغيير حياتك نحو الأفضل.","text_en":"Motivation comes when you realize that every day is a new opportunity to make a difference, follow your passion, and change your life for the better.","author":"حكمة تحفيزية","category":"motivation"},
+  {"id":333,"text_ar":"الحب ليس مجرد كلمات، بل أفعال صغيرة يومية، لحظات صادقة، واهتمام مستمر يجعل العلاقة تنمو وتزدهر.","text_en":"Love is not just words; it is small daily actions, sincere moments, and continuous care that make a relationship grow and flourish.","author":"حكمة تحفيزية","category":"love"},
+  {"id":334,"text_ar":"كل تحدٍ تواجهه، وكل تجربة صعبة تمر بها، تمنحك القوة لتصبح الشخص الذي طالما حلمت بأن تكونه.","text_en":"Every challenge you face, and every difficult experience you go through, gives you the strength to become the person you have always dreamed of being.","author":"حكمة تحفيزية","category":"motivation"},
+  {"id":335,"text_ar":"الحب الحقيقي يمنحك الحرية والاطمئنان، يشعل الشغف في قلبك، ويعلمك كيف تكون حاضرًا بكل لحظة مع من تحب.","text_en":"True love gives you freedom and peace, ignites passion in your heart, and teaches you how to be present in every moment with those you love.","author":"حكمة تحفيزية","category":"love"},
+  {"id":336,"text_ar":"التحفيز يبدأ من داخلك، من إدراكك لقيمتك وقدرتك على تحقيق أهدافك، ومن رغبتك في أن تصنع فرقًا حقيقيًا في حياتك وحياة الآخرين.","text_en":"Motivation starts from within, from realizing your worth and ability to achieve your goals, and from your desire to make a real difference in your life and others'.","author":"حكمة تحفيزية","category":"motivation"},
+  {"id":337,"text_ar":"الحياة تصبح أكثر إشراقًا عندما نحب بصدق، ونحفز أنفسنا على النمو، ونؤمن أن كل يوم يحمل فرصة جديدة للسعادة.","text_en":"Life becomes brighter when we love sincerely, motivate ourselves to grow, and believe that every day carries a new opportunity for happiness.","author":"حكمة تحفيزية","category":"love"},
+  {"id":338,"text_ar":"كل خطوة صغيرة نحو حلمك هي انتصار، وكل لحظة تمنح فيها الحب بدون شروط هي شهادة على قوة قلبك وروحك.","text_en":"Every small step toward your dream is a victory, and every moment you give love unconditionally is a testament to the strength of your heart and soul.","author":"حكمة تحفيزية","category":"love"},
+  {"id":339,"text_ar":"التحفيز الحقيقي هو أن تستيقظ كل صباح وتقرر أن تكون أفضل نسخة من نفسك، مهما كانت الصعوبات التي تواجهك.","text_en":"True motivation is waking up every morning and deciding to be the best version of yourself, no matter the challenges you face.","author":"حكمة تحفيزية","category":"motivation"},
+  {"id":340,"text_ar":"الحب لا يعرف الحدود، لا يعرف الخوف، ولا يعرف التردد؛ هو الشعور الذي يمنح الحياة معنى ويجعل الروح تزدهر.","text_en":"Love knows no boundaries, no fear, and no hesitation; it is the feeling that gives life meaning and makes the soul flourish.","author":"حكمة تحفيزية","category":"love"},
+  {"id":341,"text_ar":"كل يوم يحمل فرصة جديدة لتغيير حياتك، للتعلم، للنمو، وللتقرب أكثر من الأشخاص الذين تحبهم حقًا.","text_en":"Every day carries a new opportunity to change your life, to learn, to grow, and to get closer to the people you truly love.","author":"حكمة تحفيزية","category":"motivation"},
+  {"id":342,"text_ar":"الحب الحقيقي هو القدرة على منح الثقة، الاحترام، والدعم، حتى في أصعب اللحظات، مما يجعل العلاقة أقوى وأعمق.","text_en":"True love is the ability to give trust, respect, and support even in the toughest moments, making the relationship stronger and deeper.","author":"حكمة تحفيزية","category":"love"},
+  {"id":343,"text_ar":"التحفيز ينبع من الشغف الداخلي، من الرغبة في تحقيق أحلامك، ومن إدراك أن كل جهد تبذله اليوم يصنع نجاح الغد.","text_en":"Motivation stems from inner passion, the desire to achieve your dreams, and realizing that every effort you make today builds tomorrow's success.","author":"حكمة تحفيزية","category":"motivation"},
+  {"id":344,"text_ar":"الحب يجعلنا نرى جمال الآخرين بعيون القلب، ويعلمنا الصبر، والتفهم، والتسامح، ويضيف لحياتنا معنى لا يمكن للوقت أن يمحوه.","text_en":"Love allows us to see the beauty in others through the eyes of the heart, teaches patience, understanding, and forgiveness, and adds meaning to our lives that time cannot erase.","author":"حكمة تحفيزية","category":"love"},
+  {"id":345,"text_ar":"كل نجاح صغير، وكل لحظة تضحك فيها، وكل كلمة حب تقولها، هي خطوة نحو حياة أكثر سعادة وعمقًا.","text_en":"Every small success, every moment you laugh, every word of love you say, is a step toward a happier and deeper life.","author":"حكمة تحفيزية","category":"motivation"},
+  {"id":346,"text_ar":"الحياة تصبح أجمل عندما نحب بلا شروط، ونعيش بشغف، ونعطي أفضل ما لدينا للآخرين، دون انتظار المقابل.","text_en":"Life becomes more beautiful when we love unconditionally, live with passion, and give our best to others without expecting anything in return.","author":"حكمة تحفيزية","category":"love"},
+  {"id":347,"text_ar":"التحفيز الحقيقي هو إدراك أن كل يوم يحمل فرصة لتكون صانعًا للتغيير، في نفسك وفي حياة من تحب.","text_en":"True motivation is realizing that every day carries an opportunity to be a maker of change, in yourself and in the lives of those you love.","author":"حكمة تحفيزية","category":"motivation"},
+  {"id":348,"text_ar":"الحب لا يعني أن تكون دائمًا متفقًا، بل أن تستطيع التواصل بصدق، والمضي قدمًا معًا بالرغم من الاختلافات.","text_en":"Love does not mean always agreeing; it means being able to communicate honestly and move forward together despite differences.","author":"حكمة تحفيزية","category":"love"},
+  {"id":349,"text_ar":"كل يوم فرصة جديدة لتعلم، للنمو، ولإظهار الحب لمن حولك، لتعيش حياة مليئة بالشغف والمعنى.","text_en":"Every day is a new opportunity to learn, grow, and show love to those around you, to live a life full of passion and meaning.","author":"حكمة تحفيزية","category":"motivation"},
+  {"id":350,"text_ar":"الحياة تزدهر عندما تجمع بين الحب الحقيقي، والشغف الداخلي، والإصرار على تحويل الأحلام إلى واقع ملموس.","text_en":"Life flourishes when you combine true love, inner passion, and determination to turn dreams into tangible reality.","author":"حكمة تحفيزية","category":"love"}
+
+]
